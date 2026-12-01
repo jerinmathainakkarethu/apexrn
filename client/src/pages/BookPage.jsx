@@ -87,7 +87,7 @@ export default function BookPage() {
                 src={jotformConfig.url}
                 className="book-form-iframe"
                 loading="eager"
-                scrolling="no"
+                scrolling="auto"
                 allow="payment"
                 allowFullScreen
                 referrerPolicy="strict-origin-when-cross-origin"

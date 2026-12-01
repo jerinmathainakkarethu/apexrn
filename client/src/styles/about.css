@@ -1285,12 +1285,18 @@
   }
 
   .about-benefit-heading h1,
-  .about-story-heading h2,
   .about-section-heading h2 {
     font-size: clamp(36px, 5.2vw, 54px);
     line-height: 1.04;
-    margin-top: 14px;
+    margin-top: 5px;
     margin-bottom: 18px;
+  }
+
+  .about-story-heading h2 {
+     font-size: clamp(36px, 5.2vw, 54px);
+    line-height: 1.04;
+    margin-top: 0px !important;
+    margin-bottom: 5px !important;
   }
 
   .about-benefit-copy > p,

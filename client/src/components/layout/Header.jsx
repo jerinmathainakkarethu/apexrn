@@ -9,7 +9,12 @@ import siteLogo from "../../assets/site-logo-black.png";
  * overridable rather than hardcoded. Both files are 1774x887, so
  * `.brand img { width: 150px }` renders either one identically.
  */
-export default function Header({ transparent = false, logo = siteLogo }) {
+export default function Header({
+  transparent = false,
+  logo = siteLogo,
+  className = "",
+  navigationId = "primary-navigation",
+}) {
   const [open, setOpen] = useState(false);
   const [closing, setClosing] = useState(false);
   const menuButtonRef = useRef(null);
@@ -64,7 +69,7 @@ export default function Header({ transparent = false, logo = siteLogo }) {
     <header
       className={`site-header${transparent ? " site-header-transparent" : ""}${
         open ? " menu-open" : ""
-      }`}
+      }${className ? ` ${className}` : ""}`}
     >
       <Link className="brand" aria-label="APEX RN Prep home" to="/">
         <img src={logo} alt="APEX RN Prep" />
@@ -72,7 +77,7 @@ export default function Header({ transparent = false, logo = siteLogo }) {
       <nav
         aria-label="Primary navigation"
         className={`nav${open ? " open" : closing ? " closing" : ""}`}
-        id="primary-navigation"
+        id={navigationId}
       >
         {menu.map((item) => (
           <Link
@@ -87,7 +92,7 @@ export default function Header({ transparent = false, logo = siteLogo }) {
         ))}
       </nav>
       <button
-        aria-controls="primary-navigation"
+        aria-controls={navigationId}
         aria-expanded={open}
         aria-label={open ? "Close navigation menu" : "Open navigation menu"}
         className="menu-button"

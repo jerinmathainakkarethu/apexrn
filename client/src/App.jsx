@@ -3,6 +3,7 @@ import { lazy, Suspense, useEffect, useLayoutEffect, useState } from "react";
 import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import ScrollAnimations from "./components/ScrollAnimations";
+import Header from "./components/layout/Header";
 import Loading from "./components/ui/Loading";
 
 const Home = lazy(() => import("./pages/Home"));
@@ -17,6 +18,7 @@ const BookPage = lazy(() => import("./pages/BookPage"));
 export default function App() {
   const location = useLocation();
   const [reserveVisible, setReserveVisible] = useState(false);
+  const [scrollMenuVisible, setScrollMenuVisible] = useState(false);
 
   useLayoutEffect(() => {
     if (!location.hash) window.scrollTo(0, 0);
@@ -24,19 +26,32 @@ export default function App() {
 
   useEffect(() => {
     setReserveVisible(false);
+    setScrollMenuVisible(false);
 
-    let sectionObserver;
     let mutationObserver;
+    let updateScrollMenuVisibility;
     const observeOpeningSection = () => {
       const openingSection = document.querySelector(
         "main > section, main > div > section",
       );
       if (!openingSection) return false;
 
-      sectionObserver = new IntersectionObserver(([entry]) => {
-        setReserveVisible(!entry.isIntersecting);
+      updateScrollMenuVisibility = () => {
+        const sectionTop =
+          openingSection.getBoundingClientRect().top + window.scrollY;
+        const scrollFraction = location.pathname === "/" ? 1 : 0.5;
+        const openingSectionPassed =
+          window.scrollY >=
+          sectionTop + openingSection.offsetHeight * scrollFraction;
+        setScrollMenuVisible(openingSectionPassed);
+        setReserveVisible(openingSectionPassed);
+      };
+
+      window.addEventListener("scroll", updateScrollMenuVisibility, {
+        passive: true,
       });
-      sectionObserver.observe(openingSection);
+      window.addEventListener("resize", updateScrollMenuVisibility);
+      updateScrollMenuVisibility();
       mutationObserver?.disconnect();
       return true;
     };
@@ -47,33 +62,38 @@ export default function App() {
     }
 
     return () => {
-      sectionObserver?.disconnect();
       mutationObserver?.disconnect();
+      if (updateScrollMenuVisibility) {
+        window.removeEventListener("scroll", updateScrollMenuVisibility);
+        window.removeEventListener("resize", updateScrollMenuVisibility);
+      }
     };
   }, [location.pathname]);
 
   return (
     <>
       <ScrollAnimations />
-      <div
-        aria-hidden={!reserveVisible}
-        className={`reserve-actions${reserveVisible ? " is-visible" : ""}`}
-      >
-        <a
-          className="button reserve-action reserve-contact"
-          href="https://wa.me/8133301460/?text=Hi"
-          tabIndex={reserveVisible ? undefined : -1}
-        >
-          Contact Us
-        </a>
-        <Link
-          className="button reserve-action reserve-enroll"
-          tabIndex={reserveVisible ? undefined : -1}
-          to="/book"
-        >
-          Enroll Now <ArrowRight size={17} aria-hidden="true" />
-        </Link>
-      </div>
+      {reserveVisible && (
+        <div aria-hidden={!reserveVisible} className="reserve-actions is-visible">
+          <a
+            className="button reserve-action reserve-contact"
+            href="https://wa.me/8133301460/?text=Hi"
+          >
+            Contact Us
+          </a>
+          <Link className="button reserve-action reserve-enroll" to="/book">
+            Enroll Now <ArrowRight size={17} aria-hidden="true" />
+          </Link>
+        </div>
+      )}
+      {scrollMenuVisible && (
+        <Header
+          className={`scroll-menu-only ${
+            location.pathname === "/" ? "scroll-menu-home" : "scroll-menu-default"
+          }`}
+          navigationId="scroll-menu-navigation"
+        />
+      )}
       <Suspense fallback={<Loading />}>
         <Routes>
           <Route path="/" element={<Home />} />
