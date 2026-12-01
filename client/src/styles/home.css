@@ -1406,6 +1406,13 @@ main > .hero.scroll-reveal.is-visible {
   }
 }
 
+@media (min-width: 421px) and (max-width: 480px) {
+  .course-option-footer .course-option-button {
+    width: auto;
+    flex: 0 0 auto;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .home-page .hero.scroll-reveal,
   .home-page .hero.scroll-reveal.is-visible {

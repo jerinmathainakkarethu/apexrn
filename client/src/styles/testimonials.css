@@ -817,6 +817,43 @@
   opacity: 1;
 }
 
+.home-page .testimonials .testimonial-person .testimonial-play {
+  position: static;
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.home-page .testimonials .testimonial-person .testimonial-play-icon {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  color: #fff;
+}
+
+.home-page .testimonials .testimonial-play-icon::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border: 1px solid rgba(30, 25, 20, 0.45);
+  border-radius: 50%;
+  animation: testimonialPlayPulse 2s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes testimonialPlayPulse {
+  from {
+    opacity: 0.7;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.7);
+  }
+}
+
 .testimonial-dots {
   display: flex;
   justify-content: center;
@@ -1271,6 +1308,7 @@
   .testimonial-card,
   .testimonial-play,
   .testimonial-play-label,
+  .home-page .testimonials .testimonial-play-icon::after,
   .testimonial-dots button,
   .testimonial-video-backdrop,
   .testimonial-video-modal {
