@@ -1450,7 +1450,7 @@
     padding-right: clamp(20px, 6vw, 28px);
     padding-bottom: 60px;
     padding-left: clamp(20px, 6vw, 28px);
-    padding-top: 30px;
+    padding-top: 50px;
   }
 
   .curriculum-block + .curriculum-block {

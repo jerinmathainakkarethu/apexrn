@@ -231,7 +231,11 @@ export default function TestimonialSection({
                     open();
                   }
                 }}
-                aria-label={`View ${name}'s story`}
+                aria-label={
+                  hasVideo
+                    ? `Watch ${name}'s video testimonial`
+                    : `View ${name}'s story`
+                }
               >
                 <Quote className="testimonial-quote-mark" size={30} />
                 <div className="stars" aria-label="Five stars">
@@ -246,15 +250,14 @@ export default function TestimonialSection({
                     <strong>{name}</strong>
                     <span>{item.country || "APEX RN Prep student story"}</span>
                   </div>
-                </div>
-                {/* {hasVideo && (
-                  <span className="testimonial-play" aria-hidden="true">
-                    <span className="testimonial-play-icon">
-                      <Play size={14} fill="currentColor" />
+                  {hasVideo && (
+                    <span className="testimonial-play" aria-hidden="true">
+                      <span className="testimonial-play-icon">
+                        <Play size={14} fill="currentColor" />
+                      </span>
                     </span>
-                    <span className="testimonial-play-label">Watch story</span>
-                  </span>
-                )} */}
+                  )}
+                </div>
               </article>
             );
           })}

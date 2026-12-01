@@ -3,7 +3,7 @@
    Imported once in main.jsx for every route.
    ============================================================ */
 
-@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap");
 :root {
   
     --cream: #ffffff;
@@ -15,7 +15,7 @@
     --button-hover: #115e59;
     --soft: #dcd9d0;
     --line: #dcd9d0;
-    --serif: "Playfair Display", Georgia, serif;
+    --serif: "Lora", Georgia, serif;
     --sans: "DM Sans", sans-serif;
     --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
     /* ---- Shared type scale ----
@@ -2188,7 +2188,7 @@ footer {
     --muted: #6b7574;
     --gold: #d4967d;
     --line: #dcd9d0;
-    --serif: "Playfair Display", Georgia, serif;
+    --serif: "Lora", Georgia, serif;
     --sans: "DM Sans", sans-serif;
   
     /* Section-tone palette: soft warm-neutral tints used to break up
@@ -2508,7 +2508,7 @@ body {
 }
 
 /* Type scale aligned with the reference sections on the home page
-   (.reference-section, home.css): Playfair Display headings at
+   (.reference-section, home.css): Lora headings at
    clamp(38px, 4.3vw, 62px)/0.96, DM Sans body at 15px/1.55, and an 11px/600
    eyebrow. .final-cta keeps its larger statement size, so it is split out. */
 .section-title h2 {
@@ -3862,5 +3862,109 @@ footer {
   .site-header .nav.open a {
     animation: none;
     transition: none;
+  }
+}
+
+.site-header-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.scroll-menu-only {
+  position: fixed;
+  top: max(14px, env(safe-area-inset-top));
+  right: clamp(16px, 4vw, 48px);
+  left: auto;
+  width: auto;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  z-index: 1000;
+  animation: scroll-menu-appear 300ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.scroll-menu-only .brand {
+  display: none;
+}
+
+.scroll-menu-only .menu-button {
+  display: inline-flex !important;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  color: var(--ink);
+  background: var(--cream);
+  box-shadow: 0 5px 16px rgba(23, 24, 29, 0.12);
+  cursor: pointer;
+}
+
+.scroll-menu-only.scroll-menu-home .menu-button {
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #fff;
+  background: rgba(18, 18, 18, 0.82);
+}
+
+.scroll-menu-only .nav:not(.open):not(.closing) {
+  display: none !important;
+}
+
+.scroll-menu-only .nav.open,
+.scroll-menu-only .nav.closing {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  left: auto;
+  z-index: 2;
+  display: flex;
+  width: min(320px, calc(100vw - 32px));
+  max-height: min(72svh, 560px);
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  margin: 0;
+  padding: 14px;
+  overflow: auto;
+  border: 1px solid rgba(29, 26, 22, 0.1);
+  border-radius: 16px;
+  background: linear-gradient(155deg, #fff 0%, #fbf7f2 100%);
+  box-shadow: 0 24px 48px rgba(23, 24, 29, 0.16);
+  font-size: 16px;
+}
+
+.scroll-menu-only .nav a {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: var(--ink);
+}
+
+.scroll-menu-only .nav a::after {
+  display: none;
+}
+
+@keyframes scroll-menu-appear {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-menu-only {
+    animation: none;
   }
 }

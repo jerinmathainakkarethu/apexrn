@@ -260,6 +260,18 @@ footer.site-footer {
     border-bottom: 1px solid var(--footer-line);
   }
 
+  .site-footer .site-footer-column-connect a:last-child {
+    border-bottom: 0;
+  }
+
+  .site-footer .site-footer-main {
+    border-bottom: 0;
+  }
+
+  .site-footer .site-footer-bottom {
+    border-top: 0;
+  }
+
   .site-footer .site-footer-column-connect .site-footer-label {
     margin-bottom: 0;
   }
