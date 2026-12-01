@@ -132,6 +132,13 @@
   color: var(--c-muted);
 }
 
+.contact-field-error {
+  margin: -2px 0 0;
+  color: #b4513a;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
 .contact-control {
   position: relative;
 }
@@ -194,6 +201,11 @@
   background: #fff;
   border-color: var(--c-gold);
   box-shadow: 0 0 0 4px var(--c-gold-soft);
+}
+
+.contact-page-form input[aria-invalid="true"],
+.contact-page-form textarea[aria-invalid="true"] {
+  border-color: #c8624a;
 }
 
 /* ---------- Submit + status ---------- */

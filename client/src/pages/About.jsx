@@ -7,7 +7,6 @@ import { ChevronLeft, ChevronRight, Play, Quote, X } from "lucide-react";
 import aboutContent from "../data/about.json";
 import testimonials from "../data/testimonials.json";
 import aboutInstructorImage from "../assets/about-instructor.png";
-import finalApexVideo from "../assets/final_apex.mp4";
 import finalApexPoster from "../assets/final_apex-poster.jpg";
 import Header from "../components/layout/Header";
 import Footer from "../components/layout/Footer";
@@ -113,7 +112,7 @@ export default function About() {
   const usesDefaultVideo = !content.video?.url;
   const videoSource = content.video?.url
     ? getVideoSource(content.video.url)
-    : { type: "file", src: finalApexVideo };
+    : null;
 
   const visibleGallery = galleryItems.slice(0, galleryLimit);
   const hiddenCount = galleryItems.length - visibleGallery.length;
@@ -296,7 +295,7 @@ export default function About() {
                     poster={
                       usesDefaultVideo
                         ? finalApexPoster
-                        : content.video.image
+                        : content.video.image || finalApexPoster
                     }
                     controls
                     autoPlay
@@ -332,19 +331,21 @@ export default function About() {
                 {content.video.caption && (
                   <p className="about-video-caption">{content.video.caption}</p>
                 )}
-                <button
-                  type="button"
-                  className="about-video-play"
-                  onClick={() => videoSource && setVideoPlaying(true)}
-                  aria-label={content.video.buttonLabel || "Play video"}
-                >
-                  <span className="about-video-ring" aria-hidden="true" />
-                  <span
-                    className="about-video-ring about-video-ring-delay"
-                    aria-hidden="true"
-                  />
-                  <Play size={22} fill="currentColor" />
-                </button>
+                {videoSource && (
+                  <button
+                    type="button"
+                    className="about-video-play"
+                    onClick={() => setVideoPlaying(true)}
+                    aria-label={content.video.buttonLabel || "Play video"}
+                  >
+                    <span className="about-video-ring" aria-hidden="true" />
+                    <span
+                      className="about-video-ring about-video-ring-delay"
+                      aria-hidden="true"
+                    />
+                    <Play size={22} fill="currentColor" />
+                  </button>
+                )}
               </>
             )}
           </section>
