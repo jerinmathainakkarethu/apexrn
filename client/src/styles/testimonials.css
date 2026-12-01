@@ -1044,7 +1044,7 @@
 
 @media (max-width: 800px) {
   .tm {
-    --tm-tone-pad: 70px;
+    --tm-tone-pad: 45px;
   }
 
   .tm-note {
