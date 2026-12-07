@@ -7,6 +7,7 @@ import { ChevronLeft, ChevronRight, Play, Quote, X } from "lucide-react";
 import aboutContent from "../data/about.json";
 import testimonials from "../data/testimonials.json";
 import aboutInstructorImage from "../assets/about-instructor.png";
+import finalApexVideo from "../assets/final_apex.mp4";
 import finalApexPoster from "../assets/final_apex-poster.jpg";
 import Header from "../components/layout/Header";
 import Footer from "../components/layout/Footer";
@@ -112,7 +113,7 @@ export default function About() {
   const usesDefaultVideo = !content.video?.url;
   const videoSource = content.video?.url
     ? getVideoSource(content.video.url)
-    : null;
+    : { type: "file", src: finalApexVideo };
 
   const visibleGallery = galleryItems.slice(0, galleryLimit);
   const hiddenCount = galleryItems.length - visibleGallery.length;

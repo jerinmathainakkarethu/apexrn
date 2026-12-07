@@ -17,6 +17,7 @@ export default function Header({
 }) {
   const [open, setOpen] = useState(false);
   const [closing, setClosing] = useState(false);
+  const navigationRef = useRef(null);
   const menuButtonRef = useRef(null);
   const closeTimerRef = useRef(null);
   const location = useLocation();
@@ -51,6 +52,24 @@ export default function Header({
     return () => window.removeEventListener("keydown", closeOnEscape);
   }, [open, closeMenu]);
 
+  useEffect(() => {
+    if (!open) return undefined;
+    const mobileViewport = window.matchMedia("(max-width: 760px)");
+    const closeOnOutsidePointer = (event) => {
+      if (!mobileViewport.matches) return;
+      if (
+        navigationRef.current?.contains(event.target) ||
+        menuButtonRef.current?.contains(event.target)
+      ) {
+        return;
+      }
+      closeMenu();
+    };
+    document.addEventListener("pointerdown", closeOnOutsidePointer);
+    return () =>
+      document.removeEventListener("pointerdown", closeOnOutsidePointer);
+  }, [open, closeMenu]);
+
   const toggleMenu = () => {
     if (open) {
       closeMenu();
@@ -69,7 +88,9 @@ export default function Header({
     <header
       className={`site-header${transparent ? " site-header-transparent" : ""}${
         open ? " menu-open" : ""
-      }${className ? ` ${className}` : ""}`}
+      }${closing ? " menu-closing" : ""}${
+        className ? ` ${className}` : ""
+      }`}
     >
       <Link className="brand" aria-label="APEX RN Prep home" to="/">
         <img src={logo} alt="APEX RN Prep" />
@@ -78,6 +99,7 @@ export default function Header({
         aria-label="Primary navigation"
         className={`nav${open ? " open" : closing ? " closing" : ""}`}
         id={navigationId}
+        ref={navigationRef}
       >
         {menu.map((item) => (
           <Link

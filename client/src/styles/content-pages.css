@@ -142,8 +142,8 @@
   width: 100%;
   max-width: 100%;
   min-width: 0;
-  height: 1800px;
-  min-height: 2700px;
+  min-height: 1200px;
+  height: 3100px !important;
   border: 0;
   background: #f3f3fe;
 }
@@ -212,6 +212,11 @@
   .book-form-unavailable {
     padding: 30px 24px;
   }
+
+  .book-form-iframe {
+    min-height: 1000px;
+    height: 3000px !important;
+  }
 }
 
 @media (max-width: 480px) {
@@ -222,5 +227,10 @@
 
   .book-form-card {
     border-radius: 14px;
+  }
+
+  .book-form-iframe {
+    min-height: 1000px;
+    height: 3750px !important;
   }
 }
