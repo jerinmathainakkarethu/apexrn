@@ -4,28 +4,28 @@
     "intro":  "Experience, empathy, and a practical way through one of the most important exams in your nursing journey.",
     "sectionEyebrow":  "From candidate to instructor",
     "sectionTitle":  "Teaching that remembers what it feels like.",
-    "copy":  "APEX RN Prep exists to help nurses prepare with more clarity and less noise. The program brings together personal NCLEX-RN experience, US hospital nursing experience, Level 1 trauma center experience, pharmacovigilance, case management, and focused NGN preparation.",
-    "copySecondary":  "I started APEX RN Prep after working alongside international nurses who were studying hard, paying for the right materials, and still walking into the exam feeling underprepared. The problem was rarely effort. It was that most preparation was built for a local classroom, not for nurses who had already done the work and simply needed a clear, structured way through.",
+    "copy":  "Welcome to Apex RN Prep, where preparation meets the career you are working toward. The NCLEX is not a hurdle for its own sake. It is the gateway to practicing as a registered nurse in the United States.",
+    "copySecondary":  "This program was founded after years of working alongside internationally educated nurses who had strong clinical skills but struggled with an unfamiliar exam system. The challenge was never their ability, but the lack of structured preparation tailored to their needs. Having experienced this journey myself, I understand the challenges of balancing work, licensure requirements, and returning to study after years of clinical practice. I believe that with the right guidance, focused preparation, and consistent support, capable nurses can overcome these challenges and confidently achieve NCLEX success.",
     "philosophy":  {
                        "eyebrow":  "Teaching philosophy",
                        "title":  "High-yield, concept-based, and coached live.",
-                       "copy":  "Every session is built around what actually moves a score: the concepts that come back again and again, explained in plain language, with visuals that make them easy to recall, and live coaching while you practise.",
+                       "copy":  "Every session focuses on what improves your score: the concepts that recur across the exam, explained in plain language and tied to clinical reasoning. You are coached live, Monday to Friday, with a mock test every week and a live Q&A and review to close each week. Questions are answered in the moment, not left to chance.",
                        "items":  [
                                      {
-                                         "title":  "Concept-based thinking",
-                                         "copy":  "Topics are taught as systems and patterns rather than memorised lists, so you can reason through an unfamiliar question instead of guessing."
+                                         "title":  "Concept-based learning",
+                                         "copy":  "Understand core nursing concepts through clinical reasoning rather than memorization, helping you confidently approach unfamiliar exam questions."
                                      },
                                      {
-                                         "title":  "High-yield focus",
-                                         "copy":  "Limited time goes to what is tested most often, and every block is tied to the NCLEX-RN blueprint."
+                                         "title":  "High-yield preparation",
+                                         "copy":  "Focus on frequently tested concepts aligned with the official NCLEX-RN test plan, supported by UWorld questions and detailed rationales."
                                      },
                                      {
-                                         "title":  "Simplified visuals",
-                                         "copy":  "Clean diagrams, flowcharts, and comparison charts replace dense paragraphs, so the picture stays in your memory."
+                                         "title":  "Weekly mock tests",
+                                         "copy":  "Measure your progress through weekly timed mock tests, identify knowledge gaps, and refine your preparation as you move toward exam day."
                                      },
                                      {
                                          "title":  "Live coaching",
-                                         "copy":  "You practise in class and get feedback in the moment, instead of finding out where you are weak weeks later."
+                                         "copy":  "Learn live Monday through Friday with expert guidance, immediate feedback, rationale walkthroughs, and interactive Q&A sessions."
                                      }
                                  ]
                    },

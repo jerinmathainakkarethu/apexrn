@@ -177,9 +177,6 @@ export default function Home() {
                       />
                     </div>
                     <div className="svc-item-copy">
-                      <span className="svc-item-number">
-                        {String(index + 1).padStart(2, "0")}
-                      </span>
                       <h4>{item.title}</h4>
                       {item.text && <p>{item.text}</p>}
                     </div>

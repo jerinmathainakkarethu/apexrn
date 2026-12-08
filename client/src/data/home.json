@@ -5,48 +5,48 @@
             },
     "hero":  {
                  "eyebrow":  "NCLEX-RN preparation",
-                 "title":  "Your NCLEX journey starts here.",
-                 "description":  "An 12-week live online NCLEX-RN program designed for international nurses, repeat test-takers, career changers, and nurses returning to study.",
+                 "title":  "BEYOND THE BOOKS",
+                 "description":  "12 weeks of live teaching, Monday through Friday, led by a nurse who passed the NCLEX and practiced in US hospitals. Nurses who attempted 15–24 times elsewhere have passed on their first attempt with Apex RN Prep.",
                  "primaryCta":  "Join the next cohort",
                  "secondaryCta":  "Enroll Now",
                  "image":  "/uploads/1793551891964-ydhw60bmmgc.png",
                  "imageAlt":  "APEX RN Prep banner portrait",
-                 "caption":  "A clear plan for a consequential exam.",
+                 "caption":  "Pass the NCLEX-RN in the minimum number of questions.",
                  "whatsappHref":  "https://wa.me/8133301460/?text=Hi",
                  "whatsappCta":  "Contact us on Whatsapp",
                  "noteOne":  "12 weeks",
                  "noteTwo":  "Live classes",
-                 "noteThree":  "Daily support"
+                 "noteThree":  "UWORLD INCLUDED"
              },
     "snapshot":  [
-                     "12 weeks",
-                     "Live online classes",
-                     "Monday-Friday",
-                     "Class replays"
+                     "12 WEEKS",
+                     "DAILY LIVE CLASSES",
+                     "WEEKLY MOCK TESTS",
+                     "UWORLD INCLUDED"
                  ],
     "audience":  {
                      "eyebrow":  "Made for your journey",
                      "title":  "Designed around the realities of your NCLEX journey.",
-                     "copy":  "The NCLEX is a big exam. Your preparation should feel personal, practical, and possible.",
+                     "copy":  "The NCLEX is demanding, and with the right structure behind you it is passable.",
                      "items":  [
                                    {
                                        "title":  "Internationally educated nurses",
-                                       "text":  "A clear path through a new exam, a new system, and a new chapter."
+                                       "text":  "You’ve completed the clinical training. Now, it’s about mastering the exam."
                                    },
                                    {
                                        "title":  "Repeat test-takers",
-                                       "text":  "A thoughtful reset for nurses who know the content but need a better plan."
+                                       "text":  "We bridge gaps in your preparation. Some of our students passed with us after 15–24 unsuccessful attempts elsewhere."
                                    },
                                    {
                                        "title":  "Career changers",
-                                       "text":  "Build the clinical foundation and confidence to move toward nursing."
+                                       "text":  "Starting later is no disadvantage. Week 1 begins at the fundamentals."
                                    },
                                    {
                                        "title":  "Long-gap learners",
-                                       "text":  "A steady return to study with structure, support, and room to rebuild."
+                                       "text":  "Years away from formal study is something this program is built to accommodate."
                                    }
                                ],
-                     "copySecondary":  "The NCLEX is a big exam. Your preparation should feel personal, practical, and possible."
+                     "copySecondary":  "The NCLEX is demanding, and with the right structure behind you it is passable."
                  },
     "approach":  {
                      "eyebrow":  "Why APEX RN Prep",
@@ -113,18 +113,19 @@
                     "title":  "Progress you can see and feel."
                 },
     "instructor":  {
-                       "eyebrow":  "Learn from experience that goes beyond the textbook",
+                       "eyebrow":  "PROVEN AND EFFECTIVE INSTRUCTION",
                        "title":  "A steady guide for your next chapter.",
                        "copy":  [
-                                    "APEX RN Prep is built from an understanding of both sides of the journey: taking and passing NCLEX-RN, and working with patients in US hospital settings, including a Level 1 trauma center."
+                                    "Learn from a nurse who passed the NCLEX-RN as an internationally educated nurse and went on to practice in US hospitals, including a Level 1 trauma center. Benefit from firsthand exam experience, real-world clinical knowledge, and guidance from someone who understands your journey."
                                 ],
                        "image":  "/uploads/1792062268050-2w5nb5ec7pc.png",
                        "imageAlt":  "APEX RN Prep instructor",
                        "credentials":  [
-                                           "NCLEX-RN experience",
-                                           "US hospital nursing",
-                                           "Level 1 trauma center",
-                                           "Pharmacovigilance + case management"
+                                           "Internationally educated nurse with NCLEX-RN experience",
+                                           "US hospital and Level 1 trauma center experience",
+                                           "Pharmacovigilance and case management",
+                                           "Concept-based teaching and clinical reasoning",
+                                           "Live guidance and strategic exam preparation"
                                        ]
                    },
     "process":  {
@@ -265,26 +266,26 @@
                                         ],
                       "galleryEyebrow":  "Your next chapter",
                       "galleryTitle":  "Small, focused steps toward exam day.",
-                      "galleryCopy":  "A live program shaped around the way real nurses learn, work, and return to confidence.",
+                      "galleryCopy":  "A structured 12-week journey combining live teaching, UWorld practice, clinical reasoning, and weekly mock tests.",
                       "galleryItems":  [
                                            {
-                                               "title":  "Build the foundation",
-                                               "description":  "Core concepts and safety.",
+                                               "title":  "Weeks 1–5",
+                                               "description":  "Master nursing fundamentals, patient safety, and Med-Surg concepts.",
                                                "imageAlt":  "Nursing student in blue scrubs preparing for the NCLEX with classmates"
                                            },
                                            {
-                                               "title":  "Practice with purpose",
-                                               "description":  "Guided questions and rationales.",
+                                               "title":  "Weeks 6–9",
+                                               "description":  "Explore pharmacology, maternity, pediatrics, and mental health with guided practice.",
                                                "imageAlt":  "Nurse in blue scrubs studying and taking notes at a desk"
                                            },
                                            {
-                                               "title":  "Think clinically",
-                                               "description":  "NGN and clinical judgment.",
+                                               "title":  "Week 10",
+                                               "description":  "Strengthen clinical judgment through intensive NGN case studies.",
                                                "imageAlt":  "Nurse in burgundy scrubs administering an IV to a patient"
                                            },
                                            {
-                                               "title":  "Walk in prepared",
-                                               "description":  "Mock exams and strategy.",
+                                               "title":  "Weeks 11–12",
+                                               "description":  "Complete timed mock exams and assess your readiness for exam day.",
                                                "imageAlt":  "Nurse in lavender scrubs reviewing study materials at a desk"
                                            }
                                        ]

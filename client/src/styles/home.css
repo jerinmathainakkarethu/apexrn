@@ -642,7 +642,7 @@ main > .hero.scroll-reveal.is-visible {
 }
 
 .program-card p {
-  font-size: 14px;
+  font-size: 17px;
   line-height: var(--lh-caption);
   margin: 8px 0 0;
   color: rgba(255, 255, 255, 0.75);
@@ -2025,7 +2025,7 @@ main > .hero.scroll-reveal.is-visible {
   }
 
   .home-page .program-gallery .program-card h3 + p {
-    display: none;
+    font-size: 14px;
   }
 
   .home-page .reference-audience {

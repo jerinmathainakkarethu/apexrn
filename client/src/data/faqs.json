@@ -1,1 +1,51 @@
-[{"id":2,"category_id":null,"question":"Is the class live, or is it self-paced?","answer":"Classes are live, so you can ask questions in the moment and get feedback while you are practising. Replays are available afterwards if you miss a session or want to review a topic.","sort_order":1,"status":"published"},{"id":1,"category_id":null,"question":"How long is the program and how often do classes meet?","answer":"The program runs for 11 weeks with live online classes. Most sessions are scheduled so you can plan your week around work and clinical duties, and every session is recorded so you can catch up.","sort_order":2,"status":"published"},{"id":3,"category_id":null,"question":"Do I need to be working as a nurse to join?","answer":"No. The program suits international nurses, repeat test-takers, career changers, and nurses returning to study. If you are already working clinically, the content is mapped to what you meet on the ward.","sort_order":3,"status":"published"},{"id":4,"category_id":null,"question":"What is included beyond the live classes?","answer":"Study materials, Qbank guidance, mock exams, NGN practice, class replays, WhatsApp support, and a course coordinator who can help you stay on track.","sort_order":4,"status":"published"},{"id":5,"category_id":null,"question":"How do I get support between classes?","answer":"You get access to the WhatsApp study group, where you can ask questions, discuss difficult concepts, share resources, and stay accountable with the rest of the cohort.","sort_order":5,"status":"published"},{"id":6,"category_id":null,"question":"Can I try a session before I enroll?","answer":"Yes. The free Wednesday Q&A is open to NCLEX-RN students, so you can see how the teaching works before you commit to a place.","sort_order":6,"status":"published"}]
+
+[
+  {
+    "id": 2,
+    "category_id": null,
+    "question": "Is the program live or self-paced?",
+    "answer": "The program includes live, interactive classes Monday through Friday, with direct instructor guidance, question practice, detailed rationale reviews, and immediate feedback.",
+    "sort_order": 1,
+    "status": "published"
+  },
+  {
+    "id": 1,
+    "category_id": null,
+    "question": "How long is the program, and what are the class timings?",
+    "answer": "The program runs for 12 weeks with live classes Monday through Friday. Choose between morning classes from 8:30 AM to 10:45 AM EST or evening classes from 8:30 PM to 10:45 PM EST, designed to accommodate working nurses and busy schedules.",
+    "sort_order": 2,
+    "status": "published"
+  },
+  {
+    "id": 3,
+    "category_id": null,
+    "question": "Can I join if I have previously failed the NCLEX?",
+    "answer": "Absolutely. Our program supports repeat test-takers, internationally educated nurses, career changers, and those returning to study after a long gap. Some of our students who previously attempted the NCLEX 15 to 24 times elsewhere have passed on their first attempt with Apex RN Prep.",
+    "sort_order": 3,
+    "status": "published"
+  },
+  {
+    "id": 4,
+    "category_id": null,
+    "question": "What is included in the course fee?",
+    "answer": "The course includes full access to UWorld at no additional cost, live classes Monday through Friday, weekly study materials, guided question practice, detailed rationale reviews, weekly NGN case reviews, timed mock tests every week, and continued Q&A support until your exam date.",
+    "sort_order": 4,
+    "status": "published"
+  },
+  {
+    "id": 5,
+    "category_id": null,
+    "question": "Will I receive support after completing the 12-week program?",
+    "answer": "Yes. After completing the 12-week program, you can continue attending live Wednesday and Friday Q&A sessions until your exam date. A special final revision session is also held before your NCLEX to help you approach the exam with confidence.",
+    "sort_order": 5,
+    "status": "published"
+  },
+  {
+    "id": 6,
+    "category_id": null,
+    "question": "Can I try a session before I enroll?",
+    "answer": "Yes. Every Wednesday at 12 PM EST, we host a free 30 to 45 minute live Q&A session focused on Next Generation NCLEX strategies. This session is open to all NCLEX candidates, including those who have not enrolled with Apex RN Prep.",
+    "sort_order": 6,
+    "status": "published"
+  }
+]
