@@ -193,19 +193,35 @@
                           "copy":  "Both options cover the same 12-week live NCLEX-RN prep program, taught week by week from fundamentals through to clinical judgment.",
                           "curriculumLinkText":  "See the full curriculum",
                           "curriculumHref":  "/curriculum",
+                          "offer":  {
+                                        "icon":  "🎄",
+                                        "text":  "Christmas offer – Save $200 on your enrollment"
+                                    },
+                          "includesTitle":  "Both plans include",
+                          "includes":  [
+                                           "Full UWorld access",
+                                           "Weekly study materials",
+                                           "Weekly NGN case reviews",
+                                           "Live Q\u0026A until your exam date",
+                                           "Live classes Monday to Friday",
+                                           "Guided question practice",
+                                           "Weekly mock tests",
+                                           "Final revision before your NCLEX"
+                                       ],
                           "courses":  [
                                           {
                                               "id":  "prep-full",
                                               "code":  "01",
                                               "title":  "12 Week Prep",
                                               "subtitle":  "Full payment",
-                                              "description":  "Full payment for the 12 Week Prep Course.",
+                                              "description":  "Get complete access to the 12-week NCLEX-RN prep program with a single payment, including daily live classes, full UWorld access, weekly mock tests, and ongoing support until your exam date.",
                                               "priceNote":  "One-time payment",
                                               "meta":  [
                                                            "12 weeks",
                                                            "Live online"
                                                        ],
-                                              "price":  1200,
+                                              "originalPrice":  1200,
+                                              "price":  1000,
                                               "currency":  "USD",
                                               "tone":  "clay",
                                               "href":  "/book",
@@ -216,13 +232,27 @@
                                               "code":  "02",
                                               "title":  "12 Week Prep",
                                               "subtitle":  "Installment plan",
-                                              "description":  "Installment payment for the 12 week prep course.",
-                                              "priceNote":  "Per installment",
+                                              "description":  "The same complete program with three convenient payments.",
+                                              "priceNote":  "Total in three payments",
                                               "meta":  [
                                                            "12 weeks",
                                                            "Live online"
                                                        ],
-                                              "price":  400,
+                                              "installments":  [
+                                                                   {
+                                                                       "label":  "At enrollment",
+                                                                       "amount":  400
+                                                                   },
+                                                                   {
+                                                                       "label":  "Week 3 after first payment",
+                                                                       "amount":  400
+                                                                   },
+                                                                   {
+                                                                       "label":  "Week 6 of the course",
+                                                                       "amount":  200
+                                                                   }
+                                                               ],
+                                              "price":  1000,
                                               "currency":  "USD",
                                               "tone":  "sage",
                                               "href":  "/book",

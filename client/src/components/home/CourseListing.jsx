@@ -1,40 +1,63 @@
-import { ArrowRight, Clock3, Users } from "lucide-react";
+import { ArrowRight, Check, Clock3, Users } from "lucide-react";
 import Eyebrow from "../ui/Eyebrow";
 
 export const DEFAULT_COURSE_LISTING = {
   eyebrow: "Enrollment",
   title: "Course registrations and payments.",
   copy:
-    "Both options cover the same 11-week live NCLEX-RN prep program, taught week by week from fundamentals through to clinical judgment.",
+    "Both options cover the same 12-week live NCLEX-RN prep program, taught week by week from fundamentals through to clinical judgment.",
   curriculumLinkText: "See the full curriculum",
   curriculumHref: "/curriculum",
+  // Set `offer` to null (or give it no text) to hide the banner.
+  offer: {
+    icon: "🎄",
+    text: "Christmas offer – Save $200 on your enrollment",
+  },
+  includesTitle: "Both plans include",
+  includes: [
+    "Full UWorld access",
+    "Weekly study materials",
+    "Weekly NGN case reviews",
+    "Live Q&A until your exam date",
+    "Live classes Monday to Friday",
+    "Guided question practice",
+    "Weekly mock tests",
+    "Final revision before your NCLEX",
+  ],
   courses: [
     {
       id: "prep-full",
       code: "01",
-      title: "11 Week Prep",
+      title: "12 Week Prep",
       subtitle: "Full payment",
-      description: "Full payment for the 11 Week Prep Course.",
-      priceNote: "One-time payment",
-      meta: ["11 weeks", "Live online"],
-      price: 1200,
+      description:
+        "Complete course access with a single payment, including UWorld and weekly mock tests.",
+      meta: ["12 weeks", "Live online"],
+      originalPrice: 1200,
+      price: 1000,
       currency: "USD",
+      priceNote: "One-time payment",
       tone: "clay",
-      href: "/curriculum",
+      href: "/book",
       buttonText: "Enroll",
     },
     {
       id: "prep-installment",
       code: "02",
-      title: "11 Week Prep",
+      title: "12 Week Prep",
       subtitle: "Installment plan",
-      description: "Installment payment for the 11 week prep course.",
-      priceNote: "Per installment",
-      meta: ["11 weeks", "Live online"],
-      price: 400,
+      description: "The same complete program with three convenient payments.",
+      meta: ["12 weeks", "Live online"],
+      installments: [
+        { label: "At enrollment", amount: 400 },
+        { label: "Week 3 after first payment", amount: 400 },
+        { label: "Week 6 of the course", amount: 200 },
+      ],
+      price: 1000,
       currency: "USD",
+      priceNote: "Total in three payments",
       tone: "sage",
-      href: "/curriculum",
+      href: "/book",
       buttonText: "Enroll",
     },
   ],
@@ -70,7 +93,12 @@ export default function CourseListing({ content }) {
     courses: Array.isArray(content?.courses)
       ? content.courses
       : DEFAULT_COURSE_LISTING.courses,
+    includes: Array.isArray(content?.includes)
+      ? content.includes
+      : DEFAULT_COURSE_LISTING.includes,
   };
+
+  const offer = listing.offer?.text ? listing.offer : null;
 
   return (
     <section className="section course-listing home-blue-section scroll-reveal">
@@ -88,6 +116,17 @@ export default function CourseListing({ content }) {
         </div>
       </div>
 
+      {offer && (
+        <div className="course-offer" role="note">
+          {offer.icon && (
+            <span className="course-offer-icon" aria-hidden="true">
+              {offer.icon}
+            </span>
+          )}
+          <span>{offer.text}</span>
+        </div>
+      )}
+
       {listing.courses.length > 0 && (
         <div className="course-grid">
           {listing.courses.map((course, index) => {
@@ -97,6 +136,26 @@ export default function CourseListing({ content }) {
               ];
             const meta = Array.isArray(course.meta) ? course.meta : defaults.meta;
             const tone = course.tone || defaults.tone;
+            const title = course.title ?? defaults.title;
+            const plan = course.subtitle ?? defaults.subtitle;
+            const buttonText = course.buttonText ?? defaults.buttonText;
+            const currency = course.currency || defaults.currency;
+
+            // Optional extras: only what the course itself provides
+            // (never borrowed from the defaults, so the numbers stay consistent).
+            const installments = Array.isArray(course.installments)
+              ? course.installments.filter((row) => row && row.label)
+              : [];
+            const hasOriginal =
+              Number.isFinite(Number(course.originalPrice)) &&
+              Number(course.originalPrice) > 0;
+
+            const total =
+              course.price ??
+              (installments.length
+                ? installments.reduce((sum, row) => sum + Number(row.amount || 0), 0)
+                : defaults.price);
+
             return (
               <article
                 className={`course-option-card tone-${tone}`}
@@ -106,13 +165,11 @@ export default function CourseListing({ content }) {
                   <span className="course-option-code">
                     {course.code ?? defaults.code}
                   </span>
-                  <span className="course-option-plan">
-                    {course.subtitle ?? defaults.subtitle}
-                  </span>
+                  <span className="course-option-plan">{plan}</span>
                 </div>
 
                 <div className="course-option-body">
-                  <h3>{course.title ?? defaults.title}</h3>
+                  <h3>{title}</h3>
                   <div className="course-option-meta">
                     <span>
                       <Clock3 size={15} />
@@ -126,15 +183,34 @@ export default function CourseListing({ content }) {
                   <p className="course-option-copy">
                     {course.description ?? defaults.description}
                   </p>
+
+                  {installments.length > 0 && (
+                    <ul className="course-option-installments">
+                      {installments.map((row, rowIndex) => (
+                        <li key={`${row.label}-${rowIndex}`}>
+                          <span>{row.label}</span>
+                          <strong>{formatPrice(row.amount, currency)}</strong>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
 
                 <div className="course-option-footer">
                   <div className="course-option-price">
+                    {hasOriginal && (
+                      <del
+                        className="course-option-original"
+                        aria-label={`Original price ${formatPrice(
+                          course.originalPrice,
+                          currency,
+                        )}`}
+                      >
+                        {formatPrice(course.originalPrice, currency)}
+                      </del>
+                    )}
                     <span className="course-option-price-value">
-                      {formatPrice(
-                        course.price ?? defaults.price,
-                        course.currency || defaults.currency,
-                      )}
+                      {formatPrice(total, currency)}
                     </span>
                     <span className="course-option-price-note">
                       {course.priceNote ?? defaults.priceNote}
@@ -142,15 +218,37 @@ export default function CourseListing({ content }) {
                   </div>
                   <a
                     className="button course-option-button"
-                    href="/curriculum"
+                    href={course.href || defaults.href || "/curriculum"}
+                    aria-label={`${buttonText}: ${title}, ${plan}`}
                   >
-                    {course.buttonText ?? defaults.buttonText}
+                    {buttonText}
                     <ArrowRight size={17} />
                   </a>
                 </div>
               </article>
             );
           })}
+        </div>
+      )}
+
+      {listing.includes.length > 0 && (
+        <div className="course-includes">
+          {listing.includesTitle && (
+            <h3 className="course-includes-title">{listing.includesTitle}</h3>
+          )}
+          <ul
+            className="course-includes-list"
+            style={{
+              "--include-rows": Math.ceil(listing.includes.length / 2),
+            }}
+          >
+            {listing.includes.map((item) => (
+              <li key={item}>
+                <Check size={18} aria-hidden="true" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       )}
     </section>
