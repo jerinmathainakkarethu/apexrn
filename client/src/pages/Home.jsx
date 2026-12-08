@@ -154,12 +154,19 @@ export default function Home() {
                 <Eyebrow>{c.audience.eyebrow}</Eyebrow>
                 <h2>{c.audience.title}</h2>
               </div>
-              <div className="audience-header-right">
-                {c.audience.copy && <p>{c.audience.copy}</p>}
-                {c.audience.copySecondary &&
-                  c.audience.copySecondary.trim() !== c.audience.copy?.trim() && (
-                    <p>{c.audience.copySecondary}</p>
-                  )}
+              <div
+                className={`audience-header-right${c.audience.desktopText ? " has-desktop-copy" : ""}`}
+              >
+                {c.audience.desktopText && (
+                  <p className="audience-desktop-copy">{c.audience.desktopText}</p>
+                )}
+                <div className="audience-mobile-copy">
+                  {c.audience.copy && <p>{c.audience.copy}</p>}
+                  {c.audience.copySecondary &&
+                    c.audience.copySecondary.trim() !== c.audience.copy?.trim() && (
+                      <p>{c.audience.copySecondary}</p>
+                    )}
+                </div>
               </div>
             </div>
 

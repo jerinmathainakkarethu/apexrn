@@ -1070,6 +1070,10 @@ main > .hero.scroll-reveal.is-visible {
   color: rgb(101, 101, 101);
 }
 
+.audience-desktop-copy {
+  display: none;
+}
+
 .audience-header-right p {
   font-size: var(--fs-lead);
   line-height: var(--lh-lead);
@@ -1079,6 +1083,17 @@ main > .hero.scroll-reveal.is-visible {
 
 .audience-header-right p:last-child {
   margin-bottom: 0;
+}
+
+@media (min-width: 1025px) {
+  .audience-header-right.has-desktop-copy .audience-desktop-copy {
+    display: block;
+    margin-top: 25px;
+  }
+
+  .audience-header-right.has-desktop-copy .audience-mobile-copy {
+    display: none;
+  }
 }
 
 .reference-icon {
@@ -2200,12 +2215,16 @@ main > .hero.scroll-reveal.is-visible {
 }
 
 @media (min-width: 1025px) {
+  .home-page .svc-item h4 {
+    font-family: var(--serif);
+  }
+
   .home-page .svc-item-copy > p {
     display: block;
-    margin: 10px 0 0;
+    margin: 12px 0 0;
     color: #6b706d;
-    font-size: 14px;
-    line-height: 1.55;
+    font-size: 17px;
+    line-height: 25px;
   }
 }
 
