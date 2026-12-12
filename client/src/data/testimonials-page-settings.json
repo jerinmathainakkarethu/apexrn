@@ -1,1 +1,84 @@
-{"sectionVisibility":{},"storiesSection":{"eyebrow":"Student stories","title":"Stories of progress and success","copy":"Hear how students built confidence and prepared for the NCLEX-RN with APEX RN Prep."},"beforeAfterSection":{"eyebrow":"Before and after","title":"The change in one line","copy":"A quick look at where students started and where they ended up.","beforeLabel":"BEFORE","afterLabel":"AFTER"},"beforeAfter":[{"who":"Mathew, United States","before":"I had already attempted the NCLEX-RN once, but I struggled to understand why I was getting questions wrong. I knew the nursing concepts but found it difficult to prioritize the most important information in a question and apply clinical judgment. I was using multiple study resources without a clear structure and wasn't sure what I should focus on each day..","after":"I passed my next NCLEX-RN attempt with confidence.","video":"https://youtu.be/xBs2c8iEUCc?si=7N-53rCvmfnO2GO7","videoPoster":""},{"who":"Ameya, Canada","before":"I had already attempted the NCLEX-RN once, but I struggled to understand why I was getting questions wrong. I knew the nursing concepts but found it difficult to prioritize the most important information in a question and apply clinical judgment. I was using multiple study resources without a clear structure and wasn't sure what I should focus on each day..","after":"finished the 11-week program and passed","video":"https://youtu.be/FbLUKfGYrPs?si=Tzy1IZ4NXy4nP9No","videoPoster":""},{"who":"Jerin, United States","before":"I had already attempted the NCLEX-RN once, but I struggled to understand why I was getting questions wrong. I knew the nursing concepts but found it difficult to prioritize the most important information in a question and apply clinical judgment. I was using multiple study resources without a clear structure and wasn't sure what I should focus on each day..","after":"I passed my next NCLEX-RN attempt with confidence.","video":"https://youtu.be/Y6EHFfPhpO4?si=mj4X9LdbagxduO1B","videoPoster":""},{"who":"Evana, Canada","before":"I had already attempted the NCLEX-RN once, but I struggled to understand why I was getting questions wrong. I knew the nursing concepts but found it difficult to prioritize the most important information in a question and apply clinical judgment. I was using multiple study resources without a clear structure and wasn't sure what I should focus on each day..","after":"I passed my next NCLEX-RN attempt with confidence.","video":"https://youtu.be/_QCA7Vrla2U?si=HdBU96h2JWb2R3pt","videoPoster":""}],"messagesSection":{"eyebrow":"In their own words","title":"Messages from students","copy":"Messages shared by students, with names and contact details blurred.","privacyNote":" Names, phone numbers, and email trimmed to protect student privacy."},"finalCta":{"eyebrow":"Your turn","title":"Ready to write your own success story?","copy":"Join the next APEX RN Prep cohort, or book a free consultation to talk through your plan.","primary":"Enroll Now","secondaryHref":"https://wa.me/8133301460/?text=Hi","primaryHref":"/book","secondary":"Contact us on WhatsApp"},"screenshots":[{"kind":"Whatsapp","kindLabel":"Whatsapp","caption":"Message from a student","image":"/uploads/1792863059636-59nukkzassf.jpeg","alt":""},{"kind":"","kindLabel":"","caption":"Message from a student","image":"/uploads/1792863159092-uf7p8xmpwr.jpeg","alt":""},{"kind":"Whatsapp","kindLabel":"Whatsapp","caption":"Message from a student","image":"/uploads/1792863167154-8u1e8m8e51j.jpeg","alt":""}]}
+
+{
+    "sectionVisibility": {},
+    "storiesSection": {
+        "eyebrow": "STUDENT STORIES",
+        "title": "Stories of progress and success",
+        "copy": "Every one of these nurses started where you are standing now."
+    },
+    "beforeAfterSection": {
+        "eyebrow": "REAL STUDENT EXPERIENCES",
+        "title": "Every journey has a story.",
+        "copy": "Hear directly from students about their NCLEX-RN preparation journey and experiences with APEX RN Prep.",
+        "beforeLabel": "IN THEIR WORDS",
+        "afterLabel": "RESULT"
+    },
+    "beforeAfter": [
+        {
+            "who": "Mathew, United States",
+            "before": "",
+            "after": "",
+            "video": "https://youtu.be/xBs2c8iEUCc?si=7N-53rCvmfnO2GO7",
+            "videoPoster": ""
+        },
+        {
+            "who": "Ameya, Canada",
+            "before": "",
+            "after": "",
+            "video": "https://youtu.be/FbLUKfGYrPs?si=Tzy1IZ4NXy4nP9No",
+            "videoPoster": ""
+        },
+        {
+            "who": "Jerin, United States",
+            "before": "",
+            "after": "",
+            "video": "https://youtu.be/Y6EHFfPhpO4?si=mj4X9LdbagxduO1B",
+            "videoPoster": ""
+        },
+        {
+            "who": "Evana, Canada",
+            "before": "",
+            "after": "",
+            "video": "https://youtu.be/_QCA7Vrla2U?si=HdBU96h2JWb2R3pt",
+            "videoPoster": ""
+        }
+    ],
+    "messagesSection": {
+        "eyebrow": "IN THEIR OWN WORDS",
+        "title": "Messages from our students",
+        "copy": "Personal experiences and feedback shared by students throughout their NCLEX-RN preparation journey.",
+        "privacyNote": "Personal information is withheld to protect student privacy."
+    },
+    "finalCta": {
+        "eyebrow": "YOUR NEXT CHAPTER",
+        "title": "Ready to begin your own NCLEX journey?",
+        "copy": "Tell us where your preparation stands and when you plan to take the NCLEX. Discover how our structured 12-week live program can support your next step.",
+        "primary": "Reserve your spot",
+        "secondaryHref": "https://wa.me/18133301460?text=Hi",
+        "primaryHref": "/book",
+        "secondary": "Message us on WhatsApp"
+    },
+    "screenshots": [
+        {
+            "kind": "WhatsApp",
+            "kindLabel": "WhatsApp",
+            "caption": "Message from a student",
+            "image": "/uploads/1792863059636-59nukkzassf.jpeg",
+            "alt": "Student feedback shared through WhatsApp"
+        },
+        {
+            "kind": "",
+            "kindLabel": "",
+            "caption": "Message from a student",
+            "image": "/uploads/1792863159092-uf7p8xmpwr.jpeg",
+            "alt": "Feedback shared by an APEX RN Prep student"
+        },
+        {
+            "kind": "WhatsApp",
+            "kindLabel": "WhatsApp",
+            "caption": "Message from a student",
+            "image": "/uploads/1792863167154-8u1e8m8e51j.jpeg",
+            "alt": "Student feedback shared through WhatsApp"
+        }
+    ]
+}

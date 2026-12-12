@@ -66,7 +66,7 @@ export default function BookPage() {
     <PageFrame
       eyebrow="Book / Register"
       title="Secure your spot"
-      intro="Take the next step toward your NCLEX success. Complete the registration form and our team will help you get started."
+      intro="Complete the registration form below and a member of the team will confirm your place on the next batch."
       pageClassName="book-page"
     >
       <section className="content-page-grid book-page-grid">

@@ -6,254 +6,253 @@
     "hero":  {
                  "eyebrow":  "Program details",
                  "title":  "Everything inside the 12 weeks.",
-                 "intro":  "Read the whole curriculum before you decide. Every week, every system, every question set and every mock exam is laid out below, so you can judge the plan for yourself.",
+                 "intro":  "Every block is built on the official NCLEX-RN test plan and the latest exam format. Every week, every system, every question set and both mock examinations are set out below — read it through and you will know precisely what you will have covered by the time you sit the exam.",
                  "note":  "This page is for students who want the detail before they pay. Nothing here is a summary of a longer document."
              },
     "snapshot":  [
-                     "12 weeks",
-                     "2 live sessions each week",
+                     "Daily live sessions",
+                     "Monday to Friday",
                      "7 content systems",
-                     "80-120 questions per week",
+                     "Weekly practice and review",
                      "2 full mock exams",
-                     "1 NGN case review per week"
+                     "Weekly NGN case reviews"
                  ],
     "structure":  {
                       "eyebrow":  "How the week works",
                       "title":  "Live teaching, self-study, and homework that has a point.",
-                      "copy":  "Each week follows the same rhythm. Live sessions teach and coach in real time, self-study fills the gaps on your own schedule, and homework turns the topic into something you can recall under pressure.",
-                      "items":  [
+                      "copy":  "Each week follows the same rhythm, so you always know what is coming and what good progress looks like. Live sessions carry the teaching and the coaching, independent study consolidates it around your own schedule, and structured practice turns the week&#39;s material into knowledge you can retrieve under pressure.",
+                     "items": [
                                     {
                                         "title":  "Live sessions",
-                                        "copy":  "Two live online sessions a week, each about three hours, in a morning or evening batch. Replays are posted the same evening, so a missed class is never a lost week.",
-                                        "points":  [
-                                                       "Concept teaching with slides, diagrams and flowcharts",
-                                                       "Live practice with feedback in the moment",
-                                                       "Questions asked and answered as they come up",
-                                                       "Recording posted within hours of the session"
-                                                   ]
+                                        "copy":  "Live sessions every weekday, Monday through Friday, offered in a morning or an evening batch so the program fits around your commitments. Attending live is the program: it is where you are coached, corrected and given feedback in the moment.",
+                                        "points": [
+                                            "Live online classes Monday through Friday",
+                                            "Flexible morning and evening batches",
+                                            "Interactive teaching with real-time coaching",
+                                            "Immediate corrections and personalized feedback"
+                                        ]
                                     },
                                     {
-                                        "title":  "Self-study between sessions",
-                                        "copy":  "A weekly reading pack and a self-study question set that match the live teaching, so nothing you read contradicts what you saw in class.",
-                                        "points":  [
-                                                       "Weekly reading pack and study guide",
-                                                       "60 self-study questions, untimed",
-                                                       "One-page cheat sheet for the system of the week",
-                                                       "Flashcard deck and vocabulary drill"
-                                                   ]
+                                        "title": "Independent study",
+                                        "copy": "Each week comes with its own study materials, built around that week's teaching so your independent work reinforces exactly what was covered in class.",
+                                        "points": [
+                                            "Dedicated study materials every week",
+                                            "Study resources aligned with live teaching",
+                                            "Independent learning to reinforce classroom concepts",
+                                            "Focused revision of topics covered each week"
+                                        ]
                                     },
                                     {
-                                        "title":  "Homework and follow-up",
-                                        "copy":  "Homework is short, specific and checked. It exists to find the gap while there is still time to fix it, not to fill an evening.",
-                                        "points":  [
-                                                       "40-80 timed questions, submitted before the next live session",
-                                                       "Rationale review, not just a score",
-                                                       "Weak topics are reworked the following week",
-                                                       "A short written task most weeks: a care plan, a teaching sheet or a study plan"
-                                                   ]
-                                    }
-                                ]
+                                        "title": "Practice and follow-up",
+                                        "copy": "Regular practice is set, submitted and reviewed — for the reasoning behind your answers, not simply the score. Topics you find difficult are revisited rather than left behind, which is how gaps get closed while there is still time.",
+                                        "points": [
+                                            "Regular practice assignments and submission",
+                                            "Detailed review of answers and clinical reasoning",
+                                            "Identification and revision of difficult topics",
+                                            "Continuous follow-up to close knowledge gaps"
+                                        ]
+                            }
+                        ]
                   },
     "weeksIntro":  {
                        "eyebrow":  "Week by week",
                        "title":  "Twelve weeks, in order.",
-                       "copy":  "This is the sequence we teach in. Weeks build on each other, so a missed week is repaired the following week rather than skipped."
+                       "copy":  "Before you begin we run a self-assessment to pinpoint your strengths and weaknesses, so you start knowing where your time is best spent. From there, this is the sequence in which the material is taught. The curriculum runs as a continuous cycle, so whenever you join you will cover every week of it in full."
                    },
-    "weeks":  [
-                  {
-                      "number":  "01",
-                      "title":  "Fundamentals \u0026 safety",
-                      "summary":  "The base everything else stands on: safety, assessment, delegation, documentation, infection control and the nursing process used as a habit.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, safety cheat sheet",
-                      "homework":  "60 timed questions plus one nursing-process care plan",
-                      "topics":  [
-                                     "Safety, error prevention and patient identifiers",
-                                     "Infection prevention and isolation",
-                                     "Head-to-toe assessment and focused reassessment",
-                                     "Delegation, supervision and scope of practice",
-                                     "Documentation, handoff and legal accountability",
-                                     "The nursing process applied to every scenario",
-                                     "Test"
-                                 ]
-                  },
-                  {
-                      "number":  "02",
-                      "title":  "MedSurg core systems I",
-                      "summary":  "Cardiac, respiratory and renal: the load-bearing systems, the labs that move with them, and the priority problems that repeat on the exam.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, cardiac and respiratory cheat sheet",
-                      "homework":  "80 timed questions plus one care plan for an unstable patient",
-                      "topics":  [
-                                     "Cardiac conduction, output and hemodynamics",
-                                     "Heart failure, MI and dysrhythmia priorities",
-                                     "Airway, oxygenation and ABG interpretation",
-                                     "Pneumonia, COPD, PE and chest tubes",
-                                     "Renal function, acute kidney injury and dialysis",
-                                     "Fluid balance, electrolytes and acid-base"
-                                 ]
-                  },
-                  {
-                      "number":  "03",
-                      "title":  "MedSurg core systems II",
-                      "summary":  "Neurologic, gastrointestinal, musculoskeletal and integumentary, taught as patterns of change rather than lists of facts.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, neuro and GI cheat sheet",
-                      "homework":  "80 timed questions plus one neuro or GI care plan",
-                      "topics":  [
-                                     "Stroke, seizure, increased ICP and neuromuscular conditions",
-                                     "GI bleeding, obstruction, pancreatitis and liver failure",
-                                     "Fractures, traction, casts and compartment syndrome",
-                                     "Burns, wounds and pressure injury staging",
-                                     "Pituitary and diabetes mellitus nursing care",
-                                     "Prioritising neuro and GI assessment findings"
-                                 ]
-                  },
-                  {
-                      "number":  "04",
-                      "title":  "MedSurg core systems III",
-                      "summary":  "Endocrine, hematologic, immune and perioperative care, including the patients who look stable and are not.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, endocrine and hematology cheat sheet",
-                      "homework":  "80 timed questions plus one pre-operative checklist write-up",
-                      "topics":  [
-                                     "Thyroid, adrenal and pituitary disorders",
-                                     "Anemia, clotting and thrombocytopenia",
-                                     "Leukemia, lymphoma and neutropenic precautions",
-                                     "HIV, autoimmune disease and immunosuppression",
-                                     "Pre-operative assessment and surgical safety",
-                                     "Post-operative complications and early deterioration"
-                                 ]
-                  },
-                  {
-                      "number":  "05",
-                      "title":  "MedSurg consolidation",
-                      "summary":  "Shock, sepsis, pain, multimorbidity and current care trends, then a consolidation set on everything from weeks two to four.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, shock and sepsis cheat sheet",
-                      "homework":  "100 timed questions on the medical-surgical block",
-                      "topics":  [
-                                     "Shock types, stages and first-response priorities",
-                                     "Sepsis and septic shock recognition",
-                                     "Acute and chronic pain management",
-                                     "Care of the older adult and the multimorbid patient",
-                                     "Current trends and evidence-based practice",
-                                     "Full-block consolidation set"
-                                 ]
-                  },
-                  {
-                      "number":  "06",
-                      "title":  "Pharmacology",
-                      "summary":  "Medications organised by what they do to the patient, so the safe answer is reachable without memorising every drug in the book.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, drug-class cheat sheet",
-                      "homework":  "100 timed questions, including a safe-medication-administration task",
-                      "topics":  [
-                                     "Safe medication administration and rights",
-                                     "Cardiovascular and antihypertensive drugs",
-                                     "Analgesics, anticoagulants and antiplatelets",
-                                     "Insulin, oral hypoglycemics and thyroid medications",
-                                     "Antibiotics, antivirals and adverse effects",
-                                     "High-alert medications and the checks that catch them"
-                                 ]
-                  },
-                  {
-                      "number":  "07",
-                      "title":  "Maternity \u0026 OB",
-                      "summary":  "Antepartum, labour and delivery, postpartum and newborn care, with the assessments and numbers the exam expects you to catch early.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, maternal and newborn cheat sheet",
-                      "homework":  "80 timed questions plus one birth-plan or discharge-teaching write-up",
-                      "topics":  [
-                                     "Antepartum care, prenatal risk and complications",
-                                     "Stages of labour, monitoring and analgesia",
-                                     "Caesarean recovery and postpartum priorities",
-                                     "Postpartum haemorrhage and hypertensive disorders",
-                                     "Newborn assessment, feeding and jaundice",
-                                     "Postpartum and newborn discharge teaching"
-                                 ]
-                  },
-                  {
-                      "number":  "08",
-                      "title":  "Pediatrics",
-                      "summary":  "Growth and development through age bands, then the common presentations, with doses and normal ranges separated from what is not.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, pediatric vital-signs cheat sheet",
-                      "homework":  "80 timed questions plus one age-band teaching plan",
-                      "topics":  [
-                                     "Growth, development and age-appropriate assessment",
-                                     "Pediatric vital signs and normal ranges",
-                                     "Common childhood illness and isolation",
-                                     "Fluid and medication dosing in children",
-                                     "Chronic and acute pediatric conditions",
-                                     "Family-centred care and discharge teaching"
-                                 ]
-                  },
-                  {
-                      "number":  "09",
-                      "title":  "Mental health \u0026 psych",
-                      "summary":  "Therapeutic communication, legal and ethical boundaries, crisis care, and the therapeutic medications that show up alongside them.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, mental-health nursing cheat sheet",
-                      "homework":  "80 timed questions plus one care plan for a patient in crisis",
-                      "topics":  [
-                                     "Mental status assessment and documentation",
-                                     "Therapeutic communication techniques",
-                                     "Crisis intervention, safety planning and restraint",
-                                     "Schizophrenia, mood and anxiety disorders",
-                                     "Substance use, eating disorders and trauma care",
-                                     "Psychiatric medications and side-effect monitoring"
-                                 ]
-                  },
-                  {
-                      "number":  "10",
-                      "title":  "NGN \u0026 clinical judgment",
-                      "summary":  "The Next Generation NCLEX format practised properly: prioritisation, ordered response, focused assessment, case studies andCISCE-style reasoning.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, NGN reasoning cheat sheet",
-                      "homework":  "6 NGN cases plus 60 questions, worked step by step",
-                      "topics":  [
-                                     "Extended select all that apply",
-                                     "Ordered response and ranking questions",
-                                     "Focused assessment and re-evaluation",
-                                     "Case study and progressive case format",
-                                     "Coping, adaptation and health promotion",
-                                     "Working through the reasoning out loud"
-                                 ]
-                  },
-                  {
-                      "number":  "11",
-                      "title":  "Mock exams \u0026 test-day strategy",
-                      "summary":  "Two full-length mock exams under real conditions, a written weak-area plan, and the practical side of test day.",
-                      "live":  "2 live sessions, 6 hours, including both mock reviews",
-                      "selfStudy":  "60 self-study questions, exam-day and weak-area plan",
-                      "homework":  "2 full-length mock exams and the written repair plan",
-                      "topics":  [
-                                     "Full-length mock exam one, under timed conditions",
-                                     "Full-length mock exam two, under timed conditions",
-                                     "Reviewing every miss and turning it into a rule",
-                                     "Building the final-week study plan",
-                                     "Test-day logistics, testing time and self-care",
-                                     "After the exam: licensure and first-job steps"
-                                 ]
-                  },
-                  {
-                      "number":  "12",
-                      "title":  "Mental health \u0026 psych",
-                      "summary":  "The Next Generation NCLEX format practised properly: prioritisation, ordered response, focused assessment, case studies andCISCE-style reasoning.",
-                      "live":  "2 live sessions, 6 hours",
-                      "selfStudy":  "Reading pack, 60 self-study questions, NGN reasoning cheat sheet",
-                      "homework":  "6 NGN cases plus 60 questions, worked step by step",
-                      "topics":  [
-                                     "Extended select all that apply",
-                                     "Ordered response and ranking questions",
-                                     "Focused assessment and re-evaluation",
-                                     "Case study and progressive case format",
-                                     "Coping, adaptation and health promotion",
-                                     "Working through the reasoning out loud"
-                                 ]
-                  }
-              ],
+"weeks": [
+    {
+        "number": "01",
+        "title": "Fundamentals & safety",
+        "summary": "The foundation for everything that follows: safety, assessment, delegation, documentation, infection control, and the nursing process applied as routine practice.",
+        "live": "Live sessions Monday through Friday",
+        "selfStudy": "Weekly study materials covering fundamentals and patient safety",
+        "homework": "Regular question practice, rationale review and weekly mock test",
+        "topics": [
+            "Safety, error prevention and patient identifiers",
+            "Infection prevention and isolation",
+            "Head-to-toe assessment and focused reassessment",
+            "Delegation, supervision and scope of practice",
+            "Documentation, handoff and legal accountability",
+            "The nursing process applied to every scenario"
+        ]
+    },
+    {
+        "number": "02",
+        "title": "MedSurg core systems I",
+        "summary": "Cardiovascular and respiratory — the two systems that generate the greatest share of examination questions. Taught as clinical patterns you will begin to recognise on sight.",
+        "live": "Live sessions Monday through Friday",
+        "selfStudy": "Weekly study materials covering cardiovascular and respiratory systems",
+        "homework": "Regular question practice, rationale review and weekly mock test",
+        "topics": [
+            "Cardiac conduction, output and hemodynamics",
+            "Heart failure, myocardial infarction and dysrhythmias",
+            "Cardiovascular assessment and nursing priorities",
+            "Airway management, oxygenation and respiratory assessment",
+            "Pneumonia, COPD, pulmonary embolism and chest tubes",
+            "Recognition of cardiovascular and respiratory clinical patterns"
+        ]
+    },
+    {
+        "number": "03",
+        "title": "MedSurg core systems II",
+        "summary": "Gastrointestinal, renal and endocrine, including fluid, electrolyte and acid-base balance worked through until the underlying logic is genuinely secure.",
+        "live": "Live sessions Monday through Friday",
+        "selfStudy": "Weekly study materials covering gastrointestinal, renal and endocrine systems",
+        "homework": "Regular question practice, rationale review and weekly mock test",
+        "topics": [
+            "Gastrointestinal disorders and nursing management",
+            "GI bleeding, obstruction, pancreatitis and liver failure",
+            "Renal function, acute kidney injury and dialysis",
+            "Endocrine disorders and diabetes management",
+            "Fluid and electrolyte balance",
+            "Acid-base balance and clinical interpretation"
+        ]
+    },
+    {
+        "number": "04",
+        "title": "MedSurg core systems III",
+        "summary": "Neurological, musculoskeletal, immune and integumentary systems, including the emergencies you will learn to identify from the opening line of a question.",
+        "live": "Live sessions Monday through Friday",
+        "selfStudy": "Weekly study materials covering neurological, musculoskeletal, immune and integumentary systems",
+        "homework": "Regular question practice, rationale review and weekly mock test",
+        "topics": [
+            "Neurological disorders and focused assessment",
+            "Stroke, seizures and increased intracranial pressure",
+            "Musculoskeletal disorders, fractures and mobility",
+            "Immune disorders and immunosuppression",
+            "Burns, wounds and pressure injuries",
+            "Recognition of emergencies and priority nursing interventions"
+        ]
+    },
+    {
+        "number": "05",
+        "title": "MedSurg consolidation",
+        "summary": "The systems reassembled: multi-system scenarios, prioritisation across competing patients, and your first full checkpoint on how far you have come.",
+        "live": "Live sessions Monday through Friday",
+        "selfStudy": "Consolidated study materials covering the medical-surgical systems",
+        "homework": "Multi-system question practice, rationale review and weekly mock test",
+        "topics": [
+            "Integration of medical-surgical systems",
+            "Multi-system clinical scenarios",
+            "Prioritisation across competing patients",
+            "Recognition of clinical deterioration",
+            "Clinical reasoning and nursing decision-making",
+            "Medical-surgical consolidation and progress assessment"
+        ]
+    },
+    {
+        "number": "06",
+        "title": "Pharmacology",
+        "summary": "Drug classes taught by mechanism rather than by name, covering high-alert medications, calculations, and which adverse effects warrant memorisation against those you can reason out.",
+        "live": "Live sessions Monday through Friday",
+        "selfStudy": "Weekly study materials covering drug classes, mechanisms and medication safety",
+        "homework": "Pharmacology question practice, rationale review and weekly mock test",
+        "topics": [
+            "Drug classifications and mechanisms of action",
+            "Safe medication administration",
+            "High-alert medications and safety precautions",
+            "Medication dosage calculations",
+            "Adverse effects and side-effect monitoring",
+            "Clinical reasoning in pharmacological interventions"
+        ]
+    },
+    {
+        "number": "07",
+        "title": "Maternity & OB",
+        "summary": "Antepartum, intrapartum, postpartum and newborn care, concentrating on the complications most frequently examined and the assessments that catch them.",
+        "live": "Live sessions Monday through Friday",
+        "selfStudy": "Weekly study materials covering maternal and newborn nursing",
+        "homework": "Maternity question practice, rationale review and weekly mock test",
+        "topics": [
+            "Antepartum care, prenatal assessment and complications",
+            "Intrapartum care, labour and delivery",
+            "Maternal and fetal monitoring",
+            "Postpartum assessment and nursing priorities",
+            "Newborn assessment and essential care",
+            "Recognition and management of maternal and newborn complications"
+        ]
+    },
+    {
+        "number": "08",
+        "title": "Pediatrics",
+        "summary": "Growth and development applied as an examination tool, pediatric dosing, and the conditions that present differently in children from the adult presentations already familiar to you.",
+        "live": "Live sessions Monday through Friday",
+        "selfStudy": "Weekly study materials covering pediatric nursing and developmental stages",
+        "homework": "Pediatric question practice, rationale review and weekly mock test",
+        "topics": [
+            "Growth and developmental milestones",
+            "Age-appropriate pediatric assessment",
+            "Pediatric medication and fluid dosage calculations",
+            "Common childhood illnesses and conditions",
+            "Differences between pediatric and adult clinical presentations",
+            "Age-appropriate nursing interventions and clinical priorities"
+        ]
+    },
+    {
+        "number": "09",
+        "title": "Mental health & psych",
+        "summary": "Therapeutic communication, the major disorders, psychiatric medication, and crisis and safety management — consistently one of the areas where focused work delivers the largest gain.",
+        "live": "Live sessions Monday through Friday",
+        "selfStudy": "Weekly study materials covering mental health and psychiatric nursing",
+        "homework": "Mental health question practice, rationale review and weekly mock test",
+        "topics": [
+            "Therapeutic communication techniques",
+            "Mental health assessment and nursing priorities",
+            "Major psychiatric disorders",
+            "Psychiatric medications and adverse effects",
+            "Crisis intervention and management",
+            "Patient safety and psychiatric nursing interventions"
+        ]
+    },
+    {
+        "number": "10",
+        "title": "NGN & clinical judgment",
+        "summary": "The Next Generation formats in full, including case studies, bow-tie and trend items, with the six-step clinical judgment model practised to the point of fluency.",
+        "live": "Live sessions Monday through Friday",
+        "selfStudy": "Weekly study materials covering NGN formats and clinical judgment",
+        "homework": "NGN case study practice, rationale review and weekly mock test",
+        "topics": [
+            "Next Generation NCLEX question formats",
+            "NGN case studies and progressive clinical scenarios",
+            "Bow-tie question formats",
+            "Trend items and interpretation of clinical data",
+            "Six-step clinical judgment model",
+            "Clinical reasoning, prioritisation and evaluation"
+        ]
+    },
+    {
+        "number": "11",
+        "title": "Mock exams & test-day strategy",
+        "summary": "Two full timed mock examinations that simulate the real exam environment, each followed by a structured review covering pacing, flagging, and how to approach unfamiliar content with composure.",
+        "live": "Live sessions Monday through Friday, including mock exam reviews",
+        "selfStudy": "Exam preparation materials and test-taking strategies",
+        "homework": "Two full timed mock examinations and structured rationale reviews",
+        "topics": [
+            "First full timed mock examination",
+            "Second full timed mock examination",
+            "Structured review of mock examination results",
+            "Exam pacing and time management",
+            "Question flagging and strategic decision-making",
+            "Approaching unfamiliar content with confidence"
+        ]
+    },
+    {
+        "number": "12",
+        "title": "Final review and exam readiness",
+        "summary": "The twelve weeks brought together — your weakest systems revisited using your own question data, a final timed paper, and an individual readiness review so you book the date knowing exactly where you stand.",
+        "live": "Live sessions Monday through Friday, including final readiness review",
+        "selfStudy": "Focused revision materials based on individual performance and weaker topics",
+        "homework": "Final timed mock examination and individual readiness review",
+        "topics": [
+            "Comprehensive review of the 12-week curriculum",
+            "Identification of individual knowledge gaps",
+            "Focused revision of weaker systems",
+            "Performance analysis using previous question data",
+            "Final timed mock examination",
+            "Individual exam readiness assessment"
+        ]
+    }
+],
     "systems":  {
                     "eyebrow":  "Breakdown by system",
                     "title":  "Seven systems, mapped across the 11 weeks.",
@@ -425,7 +424,7 @@
     "finalCta":  {
                      "eyebrow":  "Still deciding?",
                      "title":  "Read the plan, then talk to a person.",
-                     "copy":  "If something here does not fit your timeline or your exam date, say so. We will tell you honestly whether the program is right for you or whether you need a shorter plan.",
+                     "copy":  "If any part of this does not fit your timeline or your examination date, tell us. We will give you an honest view of what is achievable and whether this is the right program for you.",
                      "primary":  "Enroll Now",
                      "secondary":  "Contact us on WhatsApp",
                      "secondaryHref":  "https://wa.me/8133301460/?text=Hi",

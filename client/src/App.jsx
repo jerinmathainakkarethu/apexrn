@@ -11,7 +11,6 @@ const About = lazy(() => import("./pages/About"));
 const ProgramDetailsPage = lazy(() => import("./pages/ProgramDetailsPage"));
 const TestimonialsPage = lazy(() => import("./pages/TestimonialsPage"));
 const FaqPage = lazy(() => import("./pages/FaqPage"));
-const ResourcesPage = lazy(() => import("./pages/ResourcesPage"));
 const ContactPage = lazy(() => import("./pages/ContactPage"));
 const BookPage = lazy(() => import("./pages/BookPage"));
 
@@ -102,7 +101,7 @@ export default function App() {
           <Route path="/curriculum" element={<ProgramDetailsPage />} />
           <Route path="/testimonials" element={<TestimonialsPage />} />
           <Route path="/faqs" element={<FaqPage />} />
-          <Route path="/resources" element={<ResourcesPage />} />
+          <Route path="/resources" element={<Navigate to="/" replace />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/book" element={<BookPage />} />
         </Routes>

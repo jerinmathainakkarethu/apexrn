@@ -34,7 +34,6 @@ export default function Footer() {
             <Link to="/curriculum">Curriculum</Link>
             <Link to="/testimonials">Testimonials</Link>
             <Link to="/faqs">FAQs</Link>
-            <Link to="/resources">Resources</Link>
           </div>
           <div className="site-footer-column site-footer-column-connect">
             <span className="site-footer-label">Connect</span>

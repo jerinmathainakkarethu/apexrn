@@ -350,7 +350,7 @@ button {
 
 .section-title {
   
-    max-width: 650px;
+    max-width: 900px;
   
 }
 
@@ -366,7 +366,7 @@ button {
 .section-title > p {
   
     color: var(--muted);
-    max-width: 460px;
+    max-width: 900px;
     margin: 28px 0 0;
     font-size: 16px;
   
@@ -917,7 +917,7 @@ footer {
 
 .page-hero p {
   
-    max-width: 440px;
+    max-width: 900px;
     color: var(--muted);
     font-size: 17px;
   

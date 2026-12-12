@@ -317,7 +317,6 @@ export const homeContent = {
 export const menuContent = [
   { label: "Home", url: "/" },
   { label: "Pages", url: "/about" },
-  { label: "Blog", url: "/resources" },
   { label: "Curriculum", url: "/curriculum" },
   { label: "Contact", url: "/contact" },
 ];
