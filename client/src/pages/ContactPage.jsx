@@ -4,7 +4,7 @@ import "../styles/contact.css";
 import { ArrowRight, Mail, MessageCircle, User } from "lucide-react";
 import PageFrame from "../components/layout/PageFrame";
 
-const STEPS = ["Send your message", "We review it", "We get back to you"];
+const STEPS = ["Send your message", "We review it", "We respond within one working day"];
 const emailJsConfig = {
   serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID,
   templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
@@ -124,6 +124,35 @@ export default function ContactPage() {
           ))}
         </ol>
 
+        <aside className="contact-whatsapp-lead" aria-label="Contact us on WhatsApp">
+          <div className="contact-whatsapp-heading">
+            <div className="contact-whatsapp-icon" aria-hidden="true">
+              <MessageCircle size={22} />
+            </div>
+            <h2>Lead with WhatsApp</h2>
+          </div>
+          <div className="contact-whatsapp-copy">
+            <p>
+              WhatsApp is the fastest way to reach us, and usually the easiest
+              for students outside the United States.
+            </p>
+            <a
+              className="contact-whatsapp-button"
+              href="https://wa.me/18133301460"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Message us on WhatsApp
+              <ArrowRight size={16} aria-hidden="true" />
+            </a>
+            <p>
+              Alternatively, email{" "}
+              <a href="mailto:hello@apexrnprep.com">hello@apexrnprep.com</a>{" "}
+              or use the form below.
+            </p>
+          </div>
+        </aside>
+
         <form
           className="contact-page-form"
           onSubmit={handleSubmit}
@@ -197,7 +226,7 @@ export default function ContactPage() {
                 id="contact-message"
                 name="message"
                 rows="6"
-                placeholder="Where are you in your preparation, and how can we help?"
+                placeholder="Where are you in your preparation, and do you have an examination date?"
                 required
                 aria-invalid={Boolean(errors.message)}
                 aria-describedby={errors.message ? "contact-message-error" : undefined}

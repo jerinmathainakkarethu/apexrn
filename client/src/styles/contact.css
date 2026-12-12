@@ -83,6 +83,87 @@
   font: 500 12px var(--c-serif);
 }
 
+/* ---------- WhatsApp-first contact ---------- */
+
+.contact-whatsapp-lead {
+  width: min(100%, 960px);
+  margin: 0 auto 18px;
+  padding: 22px 24px;
+  display: grid;
+  grid-template-columns: minmax(190px, 0.72fr) minmax(0, 1.28fr);
+  gap: 12px 24px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  color: #eef2f6;
+}
+
+.contact-whatsapp-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.contact-whatsapp-icon {
+  width: 46px;
+  height: 46px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(45, 212, 191, 0.12);
+  border: 1px solid rgba(45, 212, 191, 0.28);
+  color: #55dbc7;
+}
+
+.contact-whatsapp-heading h2 {
+  margin: 0;
+  color: #eef2f6;
+  font: 500 22px/1.2 var(--c-serif);
+  letter-spacing: -0.02em;
+}
+
+.contact-whatsapp-copy p {
+  margin: 4px 0 0;
+  color: rgba(238, 242, 246, 0.76);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.contact-whatsapp-copy a {
+  color: #55dbc7;
+  text-decoration: underline;
+  text-decoration-color: rgba(85, 219, 199, 0.45);
+  text-underline-offset: 3px;
+}
+
+.contact-whatsapp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  margin-top: 12px;
+  padding: 9px 14px;
+  border: 1px solid rgba(85, 219, 199, 0.35);
+  border-radius: 10px;
+  background: rgba(45, 212, 191, 0.12);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.contact-whatsapp-button:hover {
+  border-color: rgba(85, 219, 199, 0.6);
+  background: rgba(45, 212, 191, 0.2);
+}
+
+.contact-whatsapp-copy > p:last-child {
+  margin-top: 12px;
+}
+
 /* ---------- Form card ---------- */
 
 .contact-page-form {
@@ -313,6 +394,44 @@
 
   .contact-steps {
     margin-bottom: 24px;
+  }
+
+  .contact-whatsapp-lead {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .contact-whatsapp-heading {
+    gap: 12px;
+  }
+
+  .contact-whatsapp-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .contact-whatsapp-heading h2 {
+    font-size: 21px;
+  }
+
+  .contact-whatsapp-copy {
+    min-width: 0;
+  }
+
+  .contact-whatsapp-copy > p:first-child {
+    margin-top: 14px;
+  }
+
+  .contact-whatsapp-button {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 14px;
+  }
+
+  .contact-whatsapp-copy > p:last-child {
+    margin-top: 14px;
   }
 
   .contact-page-form {

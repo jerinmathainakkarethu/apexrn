@@ -1,51 +1,114 @@
-
 [
   {
-    "id": 2,
+    "id": 1,
     "category_id": null,
-    "question": "Is the program live or self-paced?",
-    "answer": "The program includes live, interactive classes Monday through Friday, with direct instructor guidance, question practice, detailed rationale reviews, and immediate feedback.",
+    "question": "Is the class live, or is it self-paced?",
+    "answer": "Classes are live. You can raise a question the moment it occurs to you and get an answer while the material is still in front of you — which is where most of the real progress happens.",
     "sort_order": 1,
     "status": "published"
   },
   {
-    "id": 1,
+    "id": 2,
     "category_id": null,
-    "question": "How long is the program, and what are the class timings?",
-    "answer": "The program runs for 12 weeks with live classes Monday through Friday. Choose between morning classes from 8:30 AM to 10:45 AM EST or evening classes from 8:30 PM to 10:45 PM EST, designed to accommodate working nurses and busy schedules.",
+    "question": "How long is the program and how often do classes meet?",
+    "answer": "Twelve weeks, with live sessions every weekday, Monday through Friday. Sessions run in a morning batch and an evening batch, and you choose the one that fits your commitments when you enrol.",
     "sort_order": 2,
     "status": "published"
   },
   {
     "id": 3,
     "category_id": null,
-    "question": "Can I join if I have previously failed the NCLEX?",
-    "answer": "Absolutely. Our program supports repeat test-takers, internationally educated nurses, career changers, and those returning to study after a long gap. Some of our students who previously attempted the NCLEX 15 to 24 times elsewhere have passed on their first attempt with Apex RN Prep.",
+    "question": "When does the next batch begin?",
+    "answer": "You do not need to wait for one. Batches start throughout the year, but because the curriculum runs as a continuous cycle you can join at any point and still receive every topic in the twelve-week program. Message us on WhatsApp and we will get you started.",
     "sort_order": 3,
     "status": "published"
   },
   {
     "id": 4,
     "category_id": null,
-    "question": "What is included in the course fee?",
-    "answer": "The course includes full access to UWorld at no additional cost, live classes Monday through Friday, weekly study materials, guided question practice, detailed rationale reviews, weekly NGN case reviews, timed mock tests every week, and continued Q&A support until your exam date.",
+    "question": "What time are classes, and will they work from where I am?",
+    "answer": "We run a morning batch and an evening batch precisely so the program works across time zones. Tell us where you are based and we will confirm which one suits you before you commit to anything.",
     "sort_order": 4,
     "status": "published"
   },
   {
     "id": 5,
     "category_id": null,
-    "question": "Will I receive support after completing the 12-week program?",
-    "answer": "Yes. After completing the 12-week program, you can continue attending live Wednesday and Friday Q&A sessions until your exam date. A special final revision session is also held before your NCLEX to help you approach the exam with confidence.",
+    "question": "Do I need to be working as a nurse to join?",
+    "answer": "No. The program is built for internationally educated nurses, repeat test-takers, career changers, and nurses returning after time away from study. Week 1 begins at fundamentals and assumes no prior examination preparation — many of our strongest students start exactly there.",
     "sort_order": 5,
     "status": "published"
   },
   {
     "id": 6,
     "category_id": null,
-    "question": "Can I try a session before I enroll?",
-    "answer": "Yes. Every Wednesday at 12 PM EST, we host a free 30 to 45 minute live Q&A session focused on Next Generation NCLEX strategies. This session is open to all NCLEX candidates, including those who have not enrolled with Apex RN Prep.",
+    "question": "What is included beyond the live classes?",
+    "answer": "Weekly study materials built around each week's teaching, regular practice that is submitted and reviewed for reasoning rather than score alone, a weekly NGN case review, and two full mock examinations that simulate the real exam environment.",
     "sort_order": 6,
+    "status": "published"
+  },
+  {
+    "id": 7,
+    "category_id": null,
+    "question": "How much practice will I actually do?",
+    "answer": "Enough that the format stops being unfamiliar. Practice is set every week, submitted, and reviewed for the reasoning behind your answers rather than simply scored — and anything you find difficult is revisited rather than left behind.",
+    "sort_order": 7,
+    "status": "published"
+  },
+  {
+    "id": 8,
+    "category_id": null,
+    "question": "How is support provided between classes?",
+    "answer": "Questions between sessions go to the student group, where they are answered rather than left in a queue. Your homework is reviewed each week, so gaps surface while there is still time to close them.",
+    "sort_order": 8,
+    "status": "published"
+  },
+  {
+    "id": 9,
+    "category_id": null,
+    "question": "Will the course match the current exam format?",
+    "answer": "Yes. Every block is built on the official NCLEX-RN test plan, and Next Generation formats — case studies, bow-tie and trend items — are taught directly, with an NGN case review every week.",
+    "sort_order": 9,
+    "status": "published"
+  },
+  {
+    "id": 10,
+    "category_id": null,
+    "question": "I have sat the NCLEX before. Will this cover anything new?",
+    "answer": "It should. A repeat attempt is rarely a question of effort, so we begin with a self-assessment to establish where the previous preparation fell short, then direct the twelve weeks accordingly. Tell us what happened last time and we will be straight with you about whether we can help.",
+    "sort_order": 10,
+    "status": "published"
+  },
+  {
+    "id": 11,
+    "category_id": null,
+    "question": "What if I have to miss a session?",
+    "answer": "Tell us as soon as you know. The program is built around attending live — that is where the coaching, the feedback and most of the progress happen — so we treat absences individually rather than as routine, and we will work out how to keep you on track.",
+    "sort_order": 11,
+    "status": "published"
+  },
+  {
+    "id": 12,
+    "category_id": null,
+    "question": "How do I know if I am ready to book my exam date?",
+    "answer": "That is what the final weeks are for. Two full mock examinations under timed conditions, followed by a review of how you performed, so the decision to book is based on evidence rather than nerves.",
+    "sort_order": 12,
+    "status": "published"
+  },
+  {
+    "id": 13,
+    "category_id": null,
+    "question": "How do I pay, and is there an instalment option?",
+    "answer": "Two options: $1,200 paid in full at enrolment, or an instalment plan at $400 per payment spread across the program. Both cover the same twelve weeks in full.",
+    "sort_order": 13,
+    "status": "published"
+  },
+  {
+    "id": 14,
+    "category_id": null,
+    "question": "I am not sure this is right for me. What should I do?",
+    "answer": "Talk to us first. Tell us your examination date, your study history and how much time you realistically have each week. If the program does not fit your timeline, we will say so — we would rather tell you that now than take your enrolment.",
+    "sort_order": 14,
     "status": "published"
   }
 ]

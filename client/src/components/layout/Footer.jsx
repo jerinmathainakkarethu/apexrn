@@ -48,12 +48,12 @@ export default function Footer() {
               Email us
               <ArrowUpRight className="site-footer-link-arrow" size={13} aria-hidden="true" />
             </a>
-            <a href="/contact">
+            <a href="https://wa.me/18133301460" target="_blank" rel="noopener noreferrer">
               <MessageCircle size={15} aria-hidden="true" />
               WhatsApp
               <ArrowUpRight className="site-footer-link-arrow" size={13} aria-hidden="true" />
             </a>
-            <a href="/contact">
+            <a href="https://instagram.com/apexrnprep" target="_blank" rel="noopener noreferrer">
               <Instagram size={15} aria-hidden="true" />
               Instagram
               <ArrowUpRight className="site-footer-link-arrow" size={13} aria-hidden="true" />
