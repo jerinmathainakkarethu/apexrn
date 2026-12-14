@@ -14,6 +14,11 @@ import {
   Clock3,
   Play,
   MessageCircle,
+  ClipboardCheck,
+  Lightbulb,
+  RefreshCw,
+  Timer,
+  Video,
 } from "lucide-react";
 import homeContent from "../data/home.json";
 import faqs from "../data/faqs.json";
@@ -41,6 +46,32 @@ const programGalleryImages = [
   programGalleryImage3,
   programGalleryImage4,
 ];
+
+// Approach steps: pick an icon from the step's title (first match wins).
+// If nothing matches, fall back to an icon by position, so editing the
+// titles in home.json never breaks the layout.
+const APPROACH_TITLE_ICONS = [
+  [/re-?evaluat|refine|adapt/i, RefreshCw],
+  [/assess|diagnos|baseline/i, ClipboardCheck],
+  [/learn|teach|understand/i, Lightbulb],
+  [/practi[cs]e|question|qbank/i, Target],
+  [/review|live|rationale/i, Video],
+  [/test|mock|exam/i, Timer],
+];
+const APPROACH_FALLBACK_ICONS = [
+  ClipboardCheck,
+  Lightbulb,
+  Target,
+  Video,
+  Timer,
+  RefreshCw,
+];
+
+function approachIcon(title = "", index = 0) {
+  const match = APPROACH_TITLE_ICONS.find(([pattern]) => pattern.test(title));
+  if (match) return match[1];
+  return APPROACH_FALLBACK_ICONS[index % APPROACH_FALLBACK_ICONS.length];
+}
 
 export default function Home() {
   const content = homeContent;
@@ -187,6 +218,43 @@ export default function Home() {
                       <h4>{item.title}</h4>
                       {item.text && <p>{item.text}</p>}
                     </div>
+                  </article>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
+        {show("approach") && c.approach?.steps?.length > 0 && (
+          <section className="reference-section reference-approach scroll-reveal">
+            <div className="approach-header">
+              <div>
+                <Eyebrow>{c.approach.eyebrow}</Eyebrow>
+                {c.approach.label && (
+                  <p className="approach-label">{c.approach.label}</p>
+                )}
+                <h2>{c.approach.title}</h2>
+              </div>
+              <p className="approach-copy">{c.approach.copy}</p>
+            </div>
+            <div className="approach-steps">
+              {c.approach.steps.map((step, index) => {
+                const Icon = approachIcon(step.title, index);
+                const number = String(index + 1).padStart(2, "0");
+                return (
+                  <article className="approach-step" key={step.title}>
+                    <span className="approach-step-ghost" aria-hidden="true">
+                      {number}
+                    </span>
+                    {/* <div className="approach-step-top">
+                      <span className="approach-step-number">{number}</span>
+                      <span className="approach-step-line" aria-hidden="true" />
+                      <span className="approach-step-icon" aria-hidden="true">
+                        <Icon size={20} strokeWidth={1.7} />
+                      </span>
+                    </div> */}
+                    <h3>{step.title}</h3>
+                    <p>{step.copy}</p>
                   </article>
                 );
               })}

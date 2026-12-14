@@ -50,15 +50,36 @@
                      "copySecondary":  "The NCLEX is demanding, and with the right structure behind you it is passable."
                  },
     "approach":  {
-                     "eyebrow":  "Why APEX RN Prep",
-                     "title":  "More than review. A structured way to prepare.",
-                     "copy":  "We combine live teaching, high-yield materials, guided practice, and steady support so you always know what to focus on next.",
-                     "benefits":  [
-                                      "Structured 11-week plan",
-                                      "High-yield teaching",
-                                      "Clinical judgment practice",
-                                      "Ongoing student support"
-                                  ]
+                     "eyebrow":  "Our approach",
+                     "label":  "A STRATEGIC PATH TO SUCCESS",
+                     "title":  "Preparation that adapts to you.",
+                     "copy":  "We begin with a self-assessment to pinpoint your strengths and weaknesses, so the twelve weeks go where they count. Every block follows the official NCLEX-RN test plan and the current exam format.",
+                     "steps":  [
+                                   {
+                                       "title":  "Assess first",
+                                       "copy":  "We find out where you actually stand before deciding where to focus."
+                                   },
+                                   {
+                                       "title":  "Learn actively",
+                                       "copy":  "Regular practice with feedback in the moment, not reading and hoping."
+                                   },
+                                   {
+                                       "title":  "Practice with the best",
+                                       "copy":  "Train on UWorld, the #1 NCLEX question bank, with live guidance on how to review every rationale."
+                                   },
+                                   {
+                                       "title":  "Review every week, live",
+                                       "copy":  "Fridays are for question practice, rationale walkthroughs and open Q&A."
+                                   },
+                                   {
+                                       "title":  "Test yourself every week",
+                                       "copy":  "A timed mock test each week, so the format holds no surprises and you can see your progress."
+                                   },
+                                   {
+                                       "title":  "Re-evaluate continuously",
+                                       "copy":  "Your weekly mock results show what to focus on next, and your plan is refined as you go."
+                                   }
+                               ]
                  },
     "experience":  {
                        "eyebrow":  "The program experience",
@@ -191,12 +212,12 @@
     "courseListing":  {
                           "eyebrow":  "Enrollment",
                           "title":  "Course registrations and payments.",
-                          "copy":  "Both options cover the same 12-week live NCLEX-RN prep program, taught week by week from fundamentals through to clinical judgment.",
+                          "copy":  "Both options cover the same 12-week program. The only difference is the payment schedule. The next batch starts January 18, 2027, but you can join at any time. If you join mid-cycle, you can complete any missed topics in the next round at no extra cost.",
                           "curriculumLinkText":  "See the full curriculum",
                           "curriculumHref":  "/curriculum",
                           "offer":  {
                                         "icon":  "🎄",
-                                        "text":  "Christmas offer – Save $200 on your enrollment"
+                                        "text":  "Christmas Offer – Enroll for $1,000 instead of $1,200. Offer ends December 26, 2027."
                                     },
                           "includesTitle":  "Both plans include",
                           "includes":  [
@@ -221,8 +242,7 @@
                                                            "12 weeks",
                                                            "Live online"
                                                        ],
-                                              "originalPrice":  1200,
-                                              "price":  1000,
+                                              "price":  1200,
                                               "currency":  "USD",
                                               "tone":  "clay",
                                               "href":  "/book",
@@ -253,7 +273,7 @@
                                                                        "amount":  200
                                                                    }
                                                                ],
-                                              "price":  1000,
+                                              "price":  1200,
                                               "currency":  "USD",
                                               "tone":  "sage",
                                               "href":  "/book",
@@ -297,7 +317,7 @@
                                         ],
                       "galleryEyebrow":  "Your next chapter",
                       "galleryTitle":  "Small, focused steps toward exam day.",
-                      "galleryCopy":  "A structured 12-week journey combining live teaching, UWorld practice, clinical reasoning, and weekly mock tests.",
+                      "galleryCopy":  "After Week 12, keep joining our live Wednesday and Friday Q&A sessions until your exam date. A special final revision session is held right before your NCLEX.",
                       "galleryItems":  [
                                            {
                                                "title":  "Weeks 1–5",

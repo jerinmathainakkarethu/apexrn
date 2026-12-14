@@ -3,18 +3,26 @@ import { Helmet } from "react-helmet-async";
 import data from "../data/program-details.json";
 import {
   Baby,
+  BarChart3,
   BookOpen,
   Brain,
+  CalendarCheck,
+  Calculator,
   Check,
+  ClipboardCheck,
   Clock3,
+  Layers,
+  Lightbulb,
   ListChecks,
   MessageCircle,
   Pill,
   Play,
   ShieldCheck,
+  Smartphone,
   Stethoscope,
   Target,
   Users2,
+  Video,
 } from "lucide-react";
 import PageFrame from "../components/layout/PageFrame";
 import Button from "../components/ui/Button";
@@ -36,10 +44,54 @@ const RESOURCE_ICONS = {
   cheatsheet: BookOpen,
 };
 
+// UWorld features: pick an icon from the wording (first match wins).
+const UWORLD_FEATURE_ICONS = [
+  [/dosage|calculation/i, Calculator],
+  [/mobile|\bapp\b/i, Smartphone],
+  [/video/i, Video],
+  [/flashcard|notebook/i, Layers],
+  [/planner|test date/i, CalendarCheck],
+  [/performance|report/i, BarChart3],
+  [/rationale/i, Lightbulb],
+  [/mock|readiness|self-assessment|adaptive|\bcat\b/i, ClipboardCheck],
+  [/strategy|coaching/i, Target],
+  [/weekly|live/i, CalendarCheck],
+];
+
+function uworldFeatureIcon(text) {
+  const match = UWORLD_FEATURE_ICONS.find(([pattern]) => pattern.test(text));
+  return match ? match[1] : Check;
+}
+
+// Features that start with a number ("2,800+ questions...", "3 readiness
+// self-assessments...") are shown as highlight tiles. Everything comes from
+// the data itself; if fewer than two features start with a number, all of
+// them are shown as normal cards instead.
+const STAT_PATTERN = /^(\d[\d,]*\+?)\s+(.+)$/;
+const MAX_UWORLD_STATS = 3;
+
+function splitUworldFeatures(features = []) {
+  const stats = [];
+  const rest = [];
+  features.forEach((feature) => {
+    const match = typeof feature === "string" ? feature.match(STAT_PATTERN) : null;
+    if (match && stats.length < MAX_UWORLD_STATS) {
+      stats.push({
+        value: match[1],
+        label: match[2].charAt(0).toUpperCase() + match[2].slice(1),
+      });
+    } else {
+      rest.push(feature);
+    }
+  });
+  return stats.length >= 2 ? { stats, rest } : { stats: [], rest: features };
+}
+
 export default function ProgramDetailsPage() {
   const {
     seo,
     hero,
+    uworld,
     snapshot,
     structure,
     weeksIntro,
@@ -51,6 +103,9 @@ export default function ProgramDetailsPage() {
     finalCta,
   } = data;
   const isVisible = (key) => data.sectionVisibility?.[key] !== false;
+  const uworldParts = uworld
+    ? splitUworldFeatures(uworld.features)
+    : { stats: [], rest: [] };
   return (
     <PageFrame
       eyebrow={hero.eyebrow}
@@ -79,7 +134,54 @@ export default function ProgramDetailsPage() {
           ))}
         </section>}
 
-        {isVisible("structure") && <section className="curriculum-block curriculum-structure-blue">
+        {isVisible("uworld") && uworld && (
+          <section className="curriculum-block curriculum-uworld curriculum-structure-blue">
+            <div className="curriculum-uworld-head">
+              <SectionTitle eyebrow={uworld.eyebrow} copy={uworld.copy}>
+                {uworld.title}
+              </SectionTitle>
+              <div className="curriculum-uworld-included">
+                <span className="curriculum-uworld-included-icon" aria-hidden="true">
+                  <Check size={22} strokeWidth={2.6} />
+                </span>
+                <div>
+                  <small>Included</small>
+                  <p>{uworld.included}</p>
+                </div>
+              </div>
+            </div>
+
+            {uworldParts.stats.length > 0 && (
+              <ul className="curriculum-uworld-stats">
+                {uworldParts.stats.map((stat) => (
+                  <li key={`${stat.value}-${stat.label}`}>
+                    <b>{stat.value}</b>
+                    <span>{stat.label}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            <ul className="curriculum-uworld-features">
+              {uworldParts.rest.map((feature) => {
+                const Icon = uworldFeatureIcon(feature);
+                return (
+                  <li key={feature}>
+                    <span
+                      className="curriculum-uworld-feature-icon"
+                      aria-hidden="true"
+                    >
+                      <Icon size={19} strokeWidth={1.8} />
+                    </span>
+                    <span>{feature}</span>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )}
+
+        {isVisible("structure") && <section className="curriculum-block section-tone-blush">
           <SectionTitle
             eyebrow={structure.eyebrow}
             copy={structure.copy}
@@ -104,7 +206,7 @@ export default function ProgramDetailsPage() {
           </div>
         </section>}
 
-        {isVisible("weeks") && <section className="curriculum-block curriculum-weeks">
+        {isVisible("weeks") && <section className="curriculum-block curriculum-weeks curriculum-structure-blue">
           <SectionTitle eyebrow={weeksIntro.eyebrow} copy={weeksIntro.copy}>
             {weeksIntro.title}
           </SectionTitle>

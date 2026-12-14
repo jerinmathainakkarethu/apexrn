@@ -27,6 +27,12 @@
   --pd-ease: cubic-bezier(0.22, 1, 0.36, 1);
   /* top padding for the tinted section bands */
   --pd-tone-pad: 110px;
+  /* dark (blue) section palette */
+  --pd-teal: #2dd4bf;
+  --pd-teal-soft: rgba(45, 212, 191, 0.14);
+  --pd-teal-line: rgba(45, 212, 191, 0.42);
+  --pd-on-dark: #eef2f6;
+  --pd-on-dark-dim: #a9b8c6;
 }
 
 /* ---------- Intro note ---------- */
@@ -139,6 +145,249 @@
   box-shadow: var(--pd-shadow-lg);
 }
 
+/* ============================================================
+   UWORLD QUESTION BANK  (dark section)
+   Header: title + copy | glowing "included" card
+   Then:   highlight tiles (numbers) + feature cards (icons)
+   ============================================================ */
+
+.pd .curriculum-block.curriculum-uworld {
+  padding-top: clamp(52px, 7vw, 96px);
+  padding-bottom: clamp(54px, 7vw, 96px);
+}
+
+.curriculum-uworld-head,
+.curriculum-uworld-stats,
+.curriculum-uworld-features {
+  position: relative;
+  z-index: 1;
+  max-width: 1160px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---------- Header ---------- */
+
+.curriculum-uworld-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: end;
+  gap: clamp(28px, 5vw, 72px);
+  margin-bottom: clamp(34px, 4.5vw, 52px);
+}
+
+.pd .curriculum-uworld .curriculum-uworld-head .section-title {
+  max-width: none;
+  margin: 0;
+}
+
+.pd .curriculum-uworld .section-title > p {
+  margin-bottom: 0;
+}
+
+/* "Included in your course fee" card */
+.curriculum-uworld-included {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 24px 26px;
+  overflow: hidden;
+  border: 1px solid rgba(45, 212, 191, 0.38);
+  border-radius: 20px;
+  background: linear-gradient(
+    135deg,
+    rgba(45, 212, 191, 0.24),
+    rgba(255, 255, 255, 0.05) 70%
+  );
+  color: var(--pd-on-dark);
+  box-shadow:
+    0 22px 50px rgba(5, 12, 21, 0.32),
+    0 0 44px rgba(45, 212, 191, 0.12);
+}
+
+/* soft glow in the corner */
+.curriculum-uworld-included::after {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(45, 212, 191, 0.3), transparent 70%);
+  pointer-events: none;
+}
+
+.curriculum-uworld-included > div {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.curriculum-uworld-included-icon {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--pd-teal);
+  color: #0b1f24;
+  box-shadow: 0 0 0 6px rgba(45, 212, 191, 0.18);
+}
+
+.curriculum-uworld-included small {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--pd-teal);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.curriculum-uworld-included p {
+  margin: 0;
+  font-size: clamp(16px, 1.5vw, 19px);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ---------- Highlight tiles (numbers) ---------- */
+
+.curriculum-uworld-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.curriculum-uworld-stats li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 30px 28px 28px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--pd-radius);
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(45, 212, 191, 0.05) 0 1px,
+      transparent 1px 32px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(45, 212, 191, 0.05) 0 1px,
+      transparent 1px 32px
+    ),
+    rgba(255, 255, 255, 0.07);
+  box-shadow: 0 14px 32px rgba(5, 12, 21, 0.18);
+  transition: transform 0.4s var(--pd-ease), border-color 0.4s var(--pd-ease),
+    box-shadow 0.4s var(--pd-ease);
+}
+
+/* teal -> gold line along the top edge */
+.curriculum-uworld-stats li::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--pd-teal), var(--pd-gold), transparent);
+  opacity: 0.9;
+}
+
+.curriculum-uworld-stats li:hover {
+  transform: translateY(-5px);
+  border-color: var(--pd-teal-line);
+  box-shadow: 0 24px 48px rgba(5, 12, 21, 0.32), 0 0 36px var(--pd-teal-soft);
+}
+
+.curriculum-uworld-stats b {
+  font: 500 clamp(42px, 4.6vw, 64px) / 1 var(--pd-serif);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  background: linear-gradient(120deg, #5eead4, #e2a78f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.curriculum-uworld-stats span {
+  color: #b9c6d2;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+/* ---------- Feature cards (icons) ---------- */
+
+.curriculum-uworld-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.curriculum-uworld-features li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  min-height: 78px;
+  padding: 16px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #e6edf3;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  transition: transform 0.35s var(--pd-ease), border-color 0.35s var(--pd-ease),
+    background 0.35s var(--pd-ease), box-shadow 0.35s var(--pd-ease);
+}
+
+.curriculum-uworld-features li > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.curriculum-uworld-features li:hover {
+  transform: translateY(-3px);
+  border-color: var(--pd-teal-line);
+  background: rgba(255, 255, 255, 0.09);
+  box-shadow: 0 16px 34px rgba(5, 12, 21, 0.28);
+}
+
+.curriculum-uworld-feature-icon {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(45, 212, 191, 0.3);
+  border-radius: 13px;
+  background: var(--pd-teal-soft);
+  color: var(--pd-teal);
+  transition: background 0.35s var(--pd-ease), color 0.35s var(--pd-ease),
+    transform 0.35s var(--pd-ease);
+}
+
+.curriculum-uworld-features li:hover .curriculum-uworld-feature-icon {
+  background: var(--pd-teal);
+  color: #0b1f24;
+  transform: rotate(-6deg) scale(1.05);
+}
+
 /* ---------- Blocks ---------- */
 
 .curriculum-block {
@@ -204,22 +453,27 @@
 }
 
 .curriculum-structure-blue .section-title,
-.curriculum-structure-blue .curriculum-structure {
+.curriculum-structure-blue .curriculum-structure,
+.curriculum-structure-blue .curriculum-week-list {
   position: relative;
   z-index: 1;
 }
 
-.curriculum-structure-blue .section-title .eyebrow {
-  color: #2dd4bf;
+/* Heading, eyebrow and copy on dark sections.
+   Prefixed with .pd so they beat the global
+   ".curriculum-block .section-title > p" grey that used to make the
+   paragraph nearly invisible on the dark background. */
+.pd .curriculum-structure-blue .section-title .eyebrow {
+  color: var(--pd-teal);
 }
 
-.curriculum-structure-blue .section-title h2,
-.curriculum-structure-blue .section-title > p {
-  color: #eef2f6;
+.pd .curriculum-structure-blue .section-title h2 {
+  color: var(--pd-on-dark);
 }
 
-.curriculum-structure-blue .section-title > p {
-  opacity: 0.72;
+.pd .curriculum-structure-blue .section-title > p {
+  color: rgba(238, 242, 246, 0.8);
+  opacity: 1;
 }
 
 .curriculum-structure-item {
@@ -434,6 +688,16 @@
   transition: color 0.3s var(--pd-ease);
   font-family: "DM SANS", sans-serif !important;
   font-weight: 500 !important;
+}
+
+.curriculum-weeks.curriculum-structure-blue .curriculum-week-title {
+  color: var(--pd-ink);
+}
+
+.curriculum-weeks.curriculum-structure-blue
+  .curriculum-week[open]
+  .curriculum-week-title {
+  color: var(--pd-gold);
 }
 
 .curriculum-week[open] .curriculum-week-title {
@@ -1137,6 +1401,11 @@
     padding-right: 7vw;
   }
 
+  .pd .curriculum-block.curriculum-uworld {
+    padding-left: 7vw;
+    padding-right: 7vw;
+  }
+
   .pd .final-cta {
     margin-left: 7vw;
     margin-right: 7vw;
@@ -1159,6 +1428,60 @@
     flex-direction: row;
     align-items: center;
     flex-wrap: wrap;
+  }
+}
+
+/* ---------- UWorld: tablet (header stacks) ---------- */
+
+@media (max-width: 900px) {
+  .curriculum-uworld-head {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 26px;
+  }
+
+  .curriculum-uworld-included {
+    max-width: 560px;
+  }
+}
+
+/* ---------- UWorld: stat tiles stack ---------- */
+
+@media (max-width: 760px) {
+  .curriculum-uworld-stats {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .curriculum-uworld-stats li {
+    gap: 8px;
+    padding: 24px 22px 22px;
+  }
+
+  .curriculum-uworld-stats b {
+    font-size: clamp(40px, 11vw, 52px);
+  }
+}
+
+/* ---------- UWorld: feature cards in one column ---------- */
+
+@media (max-width: 700px) {
+  .curriculum-uworld-features {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .curriculum-uworld-features li {
+    min-height: 0;
+    padding: 14px 16px;
+    gap: 14px;
+    font-size: 14px;
+  }
+
+  .curriculum-uworld-feature-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
   }
 }
 
@@ -1461,8 +1784,35 @@
     padding-top: 36px;
   }
 
+  .pd .curriculum-block.curriculum-uworld {
+    padding-right: clamp(20px, 6vw, 28px);
+    padding-left: clamp(20px, 6vw, 28px);
+  }
+
   .curriculum-block .section-title {
     margin-bottom: 30px;
+  }
+
+  /* UWorld (phones) */
+  .curriculum-uworld-head {
+    gap: 20px;
+    margin-bottom: 26px;
+  }
+
+  .curriculum-uworld-included {
+    gap: 14px;
+    padding: 18px 18px;
+    border-radius: 16px;
+  }
+
+  .curriculum-uworld-included-icon {
+    width: 44px;
+    height: 44px;
+    box-shadow: 0 0 0 5px rgba(45, 212, 191, 0.18);
+  }
+
+  .curriculum-uworld-included p {
+    font-size: 16px;
   }
 
   .curriculum-block .section-title h2 {

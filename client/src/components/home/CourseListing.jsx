@@ -5,13 +5,13 @@ export const DEFAULT_COURSE_LISTING = {
   eyebrow: "Enrollment",
   title: "Course registrations and payments.",
   copy:
-    "Both options cover the same 12-week live NCLEX-RN prep program, taught week by week from fundamentals through to clinical judgment.",
+    "Both options cover the same 12-week program. The only difference is the payment schedule. The next batch starts January 18, 2027, but you can join at any time. If you join mid-cycle, you can complete any missed topics in the next round at no extra cost.",
   curriculumLinkText: "See the full curriculum",
   curriculumHref: "/curriculum",
   // Set `offer` to null (or give it no text) to hide the banner.
   offer: {
     icon: "🎄",
-    text: "Christmas offer – Save $200 on your enrollment",
+    text: "Christmas Offer – Enroll for $1,000 instead of $1,200. Offer ends December 26, 2027.",
   },
   includesTitle: "Both plans include",
   includes: [

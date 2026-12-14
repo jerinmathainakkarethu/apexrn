@@ -9,6 +9,27 @@
                  "intro":  "Every block is built on the official NCLEX-RN test plan and the latest exam format. Every week, every system, every question set and both mock examinations are set out below — read it through and you will know precisely what you will have covered by the time you sit the exam.",
                  "note":  "This page is for students who want the detail before they pay. Nothing here is a summary of a longer document."
              },
+    "uworld":  {
+                   "eyebrow":  "YOUR QUESTION BANK",
+                   "title":  "Practice on UWorld, the #1 NCLEX question bank.",
+                   "copy":  "The best question bank is only half the answer. You also need someone to teach you how to use it. UWorld's exam-style questions and detailed rationales mirror the real NCLEX environment, and we build them into your weekly practice.",
+                   "included":  "Included in your course fee at no extra cost",
+                   "features":  [
+                                    "Weekly question sets matched to what we teach that week",
+                                    "Live rationale walkthroughs on Fridays, so you learn why every answer is right or wrong",
+                                    "Strategy coaching to help you pass in the minimum number of questions",
+                                    "2,800+ NCLEX-style practice questions, including 600+ Next Gen NCLEX (NGN) questions",
+                                    "Detailed visual rationales that explain why each answer is right and why the others are wrong",
+                                    "Adaptive (CAT) practice tests that mirror the real exam",
+                                    "3 readiness self-assessments with a \"Probability of Passing\" score",
+                                    "Performance reports by subject and system to show your weak areas",
+                                    "Digital flashcards and a digital notebook",
+                                    "Dynamic study planner built around your test date",
+                                    "High-yield review videos",
+                                    "320 dosage calculation questions and 1 dosage calculation assessment",
+                                    "Mobile app access, so you can study anywhere"
+                                ]
+               },
     "snapshot":  [
                      "Daily live sessions",
                      "Monday to Friday",

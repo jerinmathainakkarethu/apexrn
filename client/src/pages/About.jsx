@@ -12,10 +12,11 @@ import finalApexPoster from "../assets/final_apex-poster.jpg";
 import Header from "../components/layout/Header";
 import Footer from "../components/layout/Footer";
 import Eyebrow from "../components/ui/Eyebrow";
+import Button from "../components/ui/Button";
 import TestimonialVideoModal from "../components/home/TestimonialVideoModal";
 
-// How many gallery images are shown at first, and added per "View more".
-const GALLERY_PAGE_SIZE = 12;
+const getGalleryPageSize = () =>
+  typeof window !== "undefined" && window.innerWidth <= 1024 ? 4 : 8;
 
 function initials(name = "") {
   return name
@@ -55,7 +56,8 @@ export default function About() {
   const content = aboutContent;
   const [activeVideo, setActiveVideo] = useState(null);
   const [videoPlaying, setVideoPlaying] = useState(false);
-  const [galleryLimit, setGalleryLimit] = useState(GALLERY_PAGE_SIZE);
+  const [galleryPageSize, setGalleryPageSize] = useState(getGalleryPageSize);
+  const [galleryLimit, setGalleryLimit] = useState(getGalleryPageSize);
   const [lightboxIndex, setLightboxIndex] = useState(null);
   const mainRef = useRef(null);
   const lightboxTouchStart = useRef(null);
@@ -64,6 +66,17 @@ export default function About() {
   const galleryItems = (content?.gallery?.items ?? content?.images ?? []).filter(
     (item) => item?.url,
   );
+
+  useEffect(() => {
+    const updateGalleryPageSize = () =>
+      setGalleryPageSize(getGalleryPageSize());
+    window.addEventListener("resize", updateGalleryPageSize);
+    return () => window.removeEventListener("resize", updateGalleryPageSize);
+  }, []);
+
+  useEffect(() => {
+    setGalleryLimit(galleryPageSize);
+  }, [galleryPageSize]);
 
   // Scroll-reveal: same pattern as the home page — watches every
   // ".scroll-reveal" section and adds "is-visible" once it enters view.
@@ -118,7 +131,7 @@ export default function About() {
   const visibleGallery = galleryItems.slice(0, galleryLimit);
   const hiddenCount = galleryItems.length - visibleGallery.length;
   const canCollapse =
-    hiddenCount === 0 && galleryItems.length > GALLERY_PAGE_SIZE;
+    hiddenCount === 0 && galleryItems.length > galleryPageSize;
   const lightboxItem =
     lightboxIndex !== null ? galleryItems[lightboxIndex] : null;
 
@@ -398,17 +411,17 @@ export default function About() {
                     type="button"
                     className="about-gallery-more-btn"
                     onClick={() =>
-                      setGalleryLimit((limit) => limit + GALLERY_PAGE_SIZE)
+                      setGalleryLimit((limit) => limit + galleryPageSize)
                     }
                   >
-                    View more
+                    See more
                     <span>{hiddenCount} more</span>
                   </button>
                 ) : (
                   <button
                     type="button"
                     className="about-gallery-more-btn"
-                    onClick={() => setGalleryLimit(GALLERY_PAGE_SIZE)}
+                    onClick={() => setGalleryLimit(galleryPageSize)}
                   >
                     Show less
                   </button>
@@ -473,6 +486,26 @@ export default function About() {
             </div>
           </section>
         )}
+
+        <section className="about-qa-cta scroll-reveal">
+          <Eyebrow>Free live Q&amp;A</Eyebrow>
+          <h2>Learn with us</h2>
+          <p>
+            Every Wednesday at 12 PM EST we host a free live 30 to 45 minute
+            Q&amp;A on strategies for Next Generation NCLEX questions, open to
+            all NCLEX candidates.
+          </p>
+          <div className="button-row">
+            <Button href="/book">Enroll Now</Button>
+            <Button
+              href="https://wa.me/18133301460"
+              secondary
+              target="_blank"
+            >
+              Contact us on WhatsApp
+            </Button>
+          </div>
+        </section>
 
         {/* Gallery lightbox (kept inside .about-page so it gets the --fx-* palette) */}
         {lightboxItem && (
