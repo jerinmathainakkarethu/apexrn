@@ -51,7 +51,7 @@ export const DEFAULT_COURSE_LISTING = {
       installments: [
         { label: "At enrollment", amount: 400 },
         { label: "Week 3 after first payment", amount: 400 },
-        { label: "Week 6 of the course", amount: 200 },
+        { label: "Week 6 of the course", amount: 400 },
       ],
       price: 1000,
       currency: "USD",
