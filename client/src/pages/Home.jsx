@@ -230,9 +230,6 @@ export default function Home() {
             <div className="approach-header">
               <div>
                 <Eyebrow>{c.approach.eyebrow}</Eyebrow>
-                {c.approach.label && (
-                  <p className="approach-label">{c.approach.label}</p>
-                )}
                 <h2>{c.approach.title}</h2>
               </div>
               <p className="approach-copy">{c.approach.copy}</p>

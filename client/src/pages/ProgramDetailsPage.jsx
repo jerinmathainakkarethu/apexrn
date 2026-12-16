@@ -173,7 +173,7 @@ export default function ProgramDetailsPage() {
                     >
                       <Icon size={19} strokeWidth={1.8} />
                     </span>
-                    <span>{feature}</span>
+                    <span className="curriculum-uworld-feature-text">{feature}</span>
                   </li>
                 );
               })}

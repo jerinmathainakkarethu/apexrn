@@ -15,8 +15,12 @@ import Eyebrow from "../components/ui/Eyebrow";
 import Button from "../components/ui/Button";
 import TestimonialVideoModal from "../components/home/TestimonialVideoModal";
 
-const getGalleryPageSize = () =>
-  typeof window !== "undefined" && window.innerWidth <= 1024 ? 4 : 8;
+const getGalleryPageSize = (totalItems) =>
+  typeof window !== "undefined" && window.innerWidth <= 600
+    ? totalItems
+    : window.innerWidth <= 1024
+      ? 4
+      : 8;
 
 function initials(name = "") {
   return name
@@ -56,8 +60,12 @@ export default function About() {
   const content = aboutContent;
   const [activeVideo, setActiveVideo] = useState(null);
   const [videoPlaying, setVideoPlaying] = useState(false);
-  const [galleryPageSize, setGalleryPageSize] = useState(getGalleryPageSize);
-  const [galleryLimit, setGalleryLimit] = useState(getGalleryPageSize);
+  const [galleryPageSize, setGalleryPageSize] = useState(() =>
+    getGalleryPageSize((content?.gallery?.items ?? content?.images ?? []).filter((item) => item?.url).length),
+  );
+  const [galleryLimit, setGalleryLimit] = useState(() =>
+    getGalleryPageSize((content?.gallery?.items ?? content?.images ?? []).filter((item) => item?.url).length),
+  );
   const [lightboxIndex, setLightboxIndex] = useState(null);
   const mainRef = useRef(null);
   const lightboxTouchStart = useRef(null);
@@ -68,11 +76,12 @@ export default function About() {
   );
 
   useEffect(() => {
-    const updateGalleryPageSize = () =>
-      setGalleryPageSize(getGalleryPageSize());
+    const updateGalleryPageSize = () => {
+      setGalleryPageSize(getGalleryPageSize(galleryItems.length));
+    };
     window.addEventListener("resize", updateGalleryPageSize);
     return () => window.removeEventListener("resize", updateGalleryPageSize);
-  }, []);
+  }, [galleryItems.length]);
 
   useEffect(() => {
     setGalleryLimit(galleryPageSize);
@@ -404,7 +413,7 @@ export default function About() {
               ))}
             </div>
 
-            {(hiddenCount > 0 || canCollapse) && (
+            {(hiddenCount > 0 || canCollapse) && galleryPageSize < galleryItems.length && (
               <div className="about-gallery-more">
                 {hiddenCount > 0 ? (
                   <button

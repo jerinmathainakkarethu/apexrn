@@ -11,7 +11,7 @@ export const DEFAULT_COURSE_LISTING = {
   // Set `offer` to null (or give it no text) to hide the banner.
   offer: {
     icon: "🎄",
-    text: "Christmas Offer – Enroll for $1,000 instead of $1,200. Offer ends December 26, 2027.",
+    text: "Christmas Offer – Enroll for $1,000 instead of $1,200. Offer ends December 26, 2026.",
   },
   includesTitle: "Both plans include",
   includes: [
