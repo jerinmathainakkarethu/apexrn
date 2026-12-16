@@ -322,7 +322,7 @@
 
 .curriculum-uworld-stats span {
   color: #b9c6d2;
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.55;
 }
 
@@ -380,6 +380,10 @@
   color: var(--pd-teal);
   transition: background 0.35s var(--pd-ease), color 0.35s var(--pd-ease),
     transform 0.35s var(--pd-ease);
+}
+
+.curriculum-uworld-feature-text {
+  font-size: 17px;
 }
 
 .curriculum-uworld-features li:hover .curriculum-uworld-feature-icon {
@@ -465,10 +469,12 @@
    paragraph nearly invisible on the dark background. */
 .pd .curriculum-structure-blue .section-title .eyebrow {
   color: var(--pd-teal);
+  font-family: "Lora", serif;
 }
 
 .pd .curriculum-structure-blue .section-title h2 {
   color: var(--pd-on-dark);
+  margin-top:12px;
 }
 
 .pd .curriculum-structure-blue .section-title > p {
@@ -1643,7 +1649,7 @@
   .curriculum-page .page-hero p {
     max-width: 660px;
     margin: 0;
-    font-size: clamp(15px, 1.8vw, 17px);
+    font-size: 14px !important;
     line-height: 1.65;
   }
 

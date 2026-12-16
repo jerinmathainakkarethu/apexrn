@@ -1140,6 +1140,7 @@ main > .hero.scroll-reveal.is-visible {
 
 .home-page .approach-header .eyebrow {
   display: inline-block !important;
+  font-family: "Lora", serif !important;
 }
 
 /* "A strategic path to success" pill */
@@ -1202,7 +1203,7 @@ main > .hero.scroll-reveal.is-visible {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  min-height: 236px;
+  min-height: 200px;
   padding: 26px 26px 30px;
   overflow: hidden;
   border: 1px solid rgba(29, 26, 22, 0.09);
@@ -1325,7 +1326,7 @@ main > .hero.scroll-reveal.is-visible {
   z-index: 1;
   margin: 0 0 10px;
   color: #202725;
-  font: 500 22px / 1.2 var(--serif);
+  font: 500 23px / 1.2 var(--serif);
   letter-spacing: -0.02em;
 }
 
@@ -1335,7 +1336,7 @@ main > .hero.scroll-reveal.is-visible {
   max-width: 34ch;
   margin: 0;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.6;
 }
 
