@@ -45,10 +45,11 @@
                      "items": [
                                     {
                                         "title":  "Live sessions",
-                                        "copy":  "Live sessions every weekday, Monday through Friday, offered in a morning or an evening batch so the program fits around your commitments. Attending live is the program: it is where you are coached, corrected and given feedback in the moment.",
+                                        "copy":  "Choose the batch that works for you (all times EST): morning or evening, both live every weekday, Monday through Friday. Attending live is the program: it is where you are coached, corrected and given feedback in the moment.",
                                         "points": [
                                             "Live online classes Monday through Friday",
-                                            "Flexible morning and evening batches",
+                                            "Morning batch: 8:30 AM – 10:45 AM EST",
+                                            "Evening batch: 8:30 PM – 10:45 PM EST",
                                             "Interactive teaching with real-time coaching",
                                             "Immediate corrections and personalized feedback"
                                         ]
