@@ -350,7 +350,7 @@ export default function Home() {
                 <Eyebrow>{c.editorial.galleryEyebrow}</Eyebrow>
                 <h2>{c.editorial.galleryTitle}</h2>
               </div>
-              <p>{c.editorial.galleryCopy}</p>
+              <p className="program-gallery-copy">{c.editorial.galleryCopy}</p>
             </div>
             <div className="program-gallery-grid">
               {c.editorial.galleryItems.map((item, index) => (
