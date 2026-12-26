@@ -1571,4 +1571,10 @@
   .tm-shot {
     flex-basis: min(440px, 84vw);
   }
+
+  .tm-shot-scroll .tm-shot {
+    flex: 0 0 calc(100% + var(--tm-scroll-edge));
+    width: calc(100% + var(--tm-scroll-edge));
+    max-width: none;
+  }
 }
