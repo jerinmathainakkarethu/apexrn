@@ -1406,6 +1406,82 @@
   display: none;
 }
 
+.tm-ba-scroll {
+  display: flex;
+  flex-direction: column;
+}
+
+.tm-ba-scroll .tm-scroll-controls.is-scrollable {
+  order: 2;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0 0;
+}
+
+.tm-ba-scroll .tm-scroll-row-track {
+  order: 1;
+}
+
+.tm-ba-scroll .tm-scroll-button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  color: var(--tm-ink);
+  background: var(--tm-paper);
+  border: 1px solid var(--tm-line);
+  border-radius: 50%;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.tm-ba-scroll .tm-scroll-button:hover:not(:disabled),
+.tm-ba-scroll .tm-scroll-button:focus-visible {
+  color: #fff;
+  background: var(--tm-gold);
+  border-color: var(--tm-gold);
+}
+
+.tm-ba-scroll .tm-scroll-button:focus-visible {
+  outline: 2px solid var(--tm-gold);
+  outline-offset: 3px;
+}
+
+.tm-ba-scroll .tm-scroll-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.tm-ba-scroll .tm-ba-list {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 22px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  touch-action: pan-x pan-y pinch-zoom;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tm-ba-scroll .tm-ba-list::-webkit-scrollbar {
+  display: none;
+}
+
+.tm-ba-scroll .tm-ba {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
 .tm-shot-scroll {
   display: flex;
   flex-direction: column;
@@ -1505,6 +1581,11 @@
     display: none;
   }
 
+  .tm-ba-scroll .tm-ba-list {
+    margin-right: 0;
+    padding-right: 0;
+  }
+
   .tm-scroll-button {
     display: grid;
     place-items: center;
@@ -1579,6 +1660,10 @@
     max-width: none;
     margin: 0;
   }
+
+  .tm-ba-scroll .tm-ba {
+    flex-basis: min(600px, 72vw);
+  }
 }
 
 @media (max-width: 800px) {
@@ -1588,6 +1673,11 @@
 }
 
 @media (max-width: 700px) {
+  .tm-ba-scroll .tm-ba {
+    flex-basis: 100%;
+    width: 100%;
+  }
+
   .tm-block {
     --tm-scroll-edge: 6vw;
   }

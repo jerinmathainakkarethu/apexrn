@@ -180,6 +180,14 @@ export default function TestimonialsPage() {
   const stories = testimonials.filter(
     (item) => item.status === "published" && (item.story || item.result),
   );
+  const journeyItems = stories.map((item) => ({
+    id: item.id,
+    who: [item.display_name, item.country].filter(Boolean).join(", "),
+    before: item.story,
+    after: item.result,
+    video: item.video_url,
+    videoPoster: item.photo_url,
+  }));
 
   return (
     <PageFrame showHero={false}>
@@ -190,86 +198,19 @@ export default function TestimonialsPage() {
             aria-label={content.storiesSection?.title || "Student stories"}
           >
             <SectionTitle
-              eyebrow={content.storiesSection?.eyebrow || "Student stories"}
-              copy={
-                content.storiesSection?.copy ||
-                "Hear how students built confidence and prepared for the NCLEX-RN with APEX RN Prep."
-              }
-            >
-              {content.storiesSection?.title || "Stories of progress and success"}
-            </SectionTitle>
-
-            <ScrollableRow className="tm-story-grid" label="student stories">
-              {stories.map((item) => {
-                const initials = item.display_name
-                  .split(/\s+/)
-                  .map((part) => part[0])
-                  .slice(0, 2)
-                  .join("");
-
-                return (
-                  <article className="tm-story" key={item.id}>
-                    <Quote
-                      className="tm-story-quote"
-                      size={28}
-                      aria-hidden="true"
-                    />
-                    <header className="tm-story-head">
-                      <span className="tm-story-initials" aria-hidden="true">
-                        {initials}
-                      </span>
-                      <div>
-                        <div className="tm-story-label">
-                          <BadgeCheck size={15} aria-hidden="true" />
-                          {item.display_name}
-                        </div>
-                        {item.country && (
-                          <span className="tm-story-attempt">{item.country}</span>
-                        )}
-                      </div>
-                    </header>
-                    <dl className="tm-steps">
-                      {item.story && (
-                        <div className="tm-step">
-                          <dt>Student experience</dt>
-                          <dd>{item.story}</dd>
-                        </div>
-                      )}
-                      {item.result && (
-                        <div className="tm-step tm-step-result">
-                          <dt>Result</dt>
-                          <dd>{item.result}</dd>
-                        </div>
-                      )}
-                    </dl>
-                  </article>
-                );
-              })}
-            </ScrollableRow>
-          </section>
-        )}
-
-        {isVisible("beforeAfter") && (
-          <section
-            className="tm-block section-tone-sage"
-            aria-label={content.beforeAfterSection?.title || "Before and after"}
-          >
-            <SectionTitle
               eyebrow={content.beforeAfterSection?.eyebrow}
               copy={content.beforeAfterSection?.copy}
             >
               {content.beforeAfterSection?.title}
             </SectionTitle>
 
-            <ScrollableRow className="tm-ba-list" label="before and after stories">
-              {beforeAfter.map((item, index) => {
-                if (!item.who && !item.before && !item.after && !item.video)
-                  return null;
-                return (
-                  <article
-                    className="tm-ba"
-                    key={item.id || `before-after-${index}`}
-                  >
+            <ScrollableRow
+              className="tm-ba-list"
+              wrapperClassName="tm-ba-scroll"
+              label="before and after stories"
+            >
+              {journeyItems.map((item) => (
+                  <article className="tm-ba" key={item.id}>
                     {item.who && (
                       <span className="tm-ba-who">{item.who}</span>
                     )}
@@ -327,11 +268,12 @@ export default function TestimonialsPage() {
                       </div>
                     </div>
                   </article>
-                );
-              })}
+              ))}
             </ScrollableRow>
           </section>
         )}
+
+       
 
         {isVisible("messages") && (
           <section
