@@ -15,7 +15,12 @@ import SectionTitle from "../components/ui/SectionTitle";
 import pageSettings from "../data/testimonials-page-settings.json";
 import testimonials from "../data/testimonials.json";
 
-function ScrollableRow({ className, label, children }) {
+function ScrollableRow({
+  className,
+  label,
+  children,
+  wrapperClassName = "",
+}) {
   const rowRef = useRef(null);
   const [scrollState, setScrollState] = useState({
     canScroll: false,
@@ -74,7 +79,7 @@ function ScrollableRow({ className, label, children }) {
   };
 
   return (
-    <div className="tm-scroll-row">
+    <div className={`tm-scroll-row ${wrapperClassName}`}>
       <div
         className={`tm-scroll-controls${scrollState.canScroll ? " is-scrollable" : ""}`}
         role="group"
@@ -340,7 +345,11 @@ export default function TestimonialsPage() {
               {content.messagesSection?.title}
             </SectionTitle>
 
-            <ScrollableRow className="tm-shot-grid" label="student messages">
+            <ScrollableRow
+              className="tm-shot-grid"
+              wrapperClassName="tm-shot-scroll"
+              label="student messages"
+            >
               {screenshots.map((shot, index) => (
                 <ScreenshotCard
                   shot={shot}

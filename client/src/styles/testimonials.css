@@ -1374,6 +1374,83 @@
   display: none;
 }
 
+.tm-shot-scroll {
+  display: flex;
+  flex-direction: column;
+}
+
+.tm-shot-scroll .tm-scroll-controls.is-scrollable {
+  order: 2;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0 0;
+}
+
+.tm-shot-scroll .tm-scroll-row-track {
+  order: 1;
+}
+
+.tm-shot-scroll .tm-scroll-button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  color: var(--tm-ink);
+  background: var(--tm-paper);
+  border: 1px solid var(--tm-line);
+  border-radius: 50%;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.tm-shot-scroll .tm-scroll-button:hover:not(:disabled),
+.tm-shot-scroll .tm-scroll-button:focus-visible {
+  color: #fff;
+  background: var(--tm-gold);
+  border-color: var(--tm-gold);
+}
+
+.tm-shot-scroll .tm-scroll-button:focus-visible {
+  outline: 2px solid var(--tm-gold);
+  outline-offset: 3px;
+}
+
+.tm-shot-scroll .tm-scroll-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.tm-shot-scroll .tm-shot-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 22px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  touch-action: pan-x pan-y pinch-zoom;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tm-shot-scroll .tm-shot-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.tm-shot-scroll .tm-shot {
+  flex: 0 0 clamp(240px, 24%, 280px);
+  min-width: 0;
+  max-width: 280px;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
 @media (max-width: 1024px) {
   .tm-scroll-row {
     display: flex;
