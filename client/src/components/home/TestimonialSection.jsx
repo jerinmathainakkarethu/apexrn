@@ -4,6 +4,14 @@ import Eyebrow from "../ui/Eyebrow";
 import TestimonialVideoModal from "./TestimonialVideoModal";
 
 const AUTO_SCROLL_GAP = 2000;
+const STORY_PREVIEW_LENGTH = 220;
+
+function storyPreview(story = "") {
+  if (story.length <= STORY_PREVIEW_LENGTH) return story;
+  const preview = story.slice(0, STORY_PREVIEW_LENGTH);
+  const lastSpace = preview.lastIndexOf(" ");
+  return `${preview.slice(0, lastSpace > 0 ? lastSpace : preview.length)}…`;
+}
 
 function initials(name) {
   return name
@@ -210,6 +218,8 @@ export default function TestimonialSection({
             const name = item.display_name || "APEX RN Prep student";
             const hasVideo = Boolean(item.video_url);
             const open = () => setActiveVideo(item);
+            const story = item.story || "";
+            const needsReadMore = story.length > STORY_PREVIEW_LENGTH;
             return (
               <article
                 className="testimonial-card"
@@ -231,17 +241,27 @@ export default function TestimonialSection({
                     open();
                   }
                 }}
-                aria-label={
-                  hasVideo
-                    ? `Watch ${name}'s video testimonial`
-                    : `View ${name}'s story`
-                }
+                aria-label={`View ${name}'s full testimonial`}
               >
                 <Quote className="testimonial-quote-mark" size={30} />
                 <div className="stars" aria-label="Five stars">
                   ★★★★★
                 </div>
-                <p>{item.story}</p>
+                <div className="testimonial-story">
+                  <p>{needsReadMore ? storyPreview(story) : story}</p>
+                  {needsReadMore && (
+                    <button
+                      type="button"
+                      className="testimonial-read-more"
+                      onClick={(event) => {
+                        event.stopPropagation();
+                        open();
+                      }}
+                    >
+                      Read more
+                    </button>
+                  )}
+                </div>
                 <div className="testimonial-person">
                   <span className="testimonial-avatar" aria-hidden="true">
                     {initials(name) || "AR"}
@@ -251,11 +271,19 @@ export default function TestimonialSection({
                     <span>{item.country || "APEX RN Prep student story"}</span>
                   </div>
                   {hasVideo && (
-                    <span className="testimonial-play" aria-hidden="true">
+                    <button
+                      type="button"
+                      className="testimonial-play"
+                      aria-label={`Watch ${name}'s video testimonial`}
+                      onClick={(event) => {
+                        event.stopPropagation();
+                        open();
+                      }}
+                    >
                       <span className="testimonial-play-icon">
                         <Play size={14} fill="currentColor" />
                       </span>
-                    </span>
+                    </button>
                   )}
                 </div>
               </article>

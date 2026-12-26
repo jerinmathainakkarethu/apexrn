@@ -732,6 +732,38 @@
   margin: 20px 0 auto;
 }
 
+.testimonial-story {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 20px 0 auto;
+}
+
+.testimonial-story p {
+  margin: 0;
+}
+
+.testimonial-read-more {
+  margin-top: 10px;
+  padding: 0;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  font: 600 13px var(--sans);
+  cursor: pointer;
+}
+
+.testimonial-read-more:hover,
+.testimonial-read-more:focus-visible {
+  color: var(--gold);
+}
+
+.testimonial-read-more:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
 .testimonial-person {
   display: flex;
   align-items: center;
