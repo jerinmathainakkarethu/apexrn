@@ -380,6 +380,55 @@
   object-fit: cover;
 }
 
+.tm-ba-video-preview {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  background: #15110d;
+  border: 0;
+  cursor: pointer;
+}
+
+.tm-ba-video-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tm-ba-video-preview > span {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: rgba(20, 18, 16, 0.82);
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.tm-ba-video-preview:hover > span,
+.tm-ba-video-preview:focus-visible > span {
+  transform: scale(1.08);
+  background: var(--tm-gold);
+}
+
+.tm-ba-video-preview:focus-visible {
+  outline: 2px solid var(--tm-gold);
+  outline-offset: -4px;
+}
+
+.tm-ba-video iframe {
+  min-width: 100%;
+  min-height: 100%;
+}
+
 /* Empty state when an item has neither a video nor fallback text yet -
    mirrors the .tm-shot-slot "Add screenshot" placeholder below. */
 .tm-ba-video-empty {
@@ -1121,6 +1170,17 @@
     width: 100%;
     min-height: 0;
     aspect-ratio: 16 / 9;
+  }
+
+  .tm-ba-after .tm-ba-video-wrap {
+    margin-inline: -18px;
+  }
+
+  .tm-ba-video iframe {
+    width: 100%;
+    height: 100%;
+    min-width: 100%;
+    min-height: 100%;
   }
 
   .tm-ba-video-empty {

@@ -7,6 +7,7 @@ import {
   EyeOff,
   Mail,
   MessageCircle,
+  Play,
   Quote,
 } from "lucide-react";
 import PageFrame from "../components/layout/PageFrame";
@@ -115,6 +116,24 @@ function isEmbeddableVideoUrl(url = "") {
   return /youtube\.com|youtu\.be|vimeo\.com/.test(url);
 }
 
+function isYouTubeUrl(url = "") {
+  return /youtube\.com|youtu\.be/.test(url);
+}
+
+function youtubeId(url = "") {
+  try {
+    const parsed = new URL(
+      /^https?:\/\//i.test(url) ? url : `https://${url}`,
+    );
+    if (parsed.hostname === "youtu.be") {
+      return parsed.pathname.split("/").filter(Boolean)[0] || "";
+    }
+    return parsed.searchParams.get("v") || "";
+  } catch {
+    return "";
+  }
+}
+
 function toEmbedUrl(url = "") {
   try {
     if (url.includes("youtu.be/")) {
@@ -170,6 +189,7 @@ function ScreenshotCard({ shot }) {
 
 export default function TestimonialsPage() {
   const content = pageSettings;
+  const [activeVideoId, setActiveVideoId] = useState(null);
   const isVisible = (key) => content.sectionVisibility?.[key] !== false;
   const beforeAfter = Array.isArray(content.beforeAfter)
     ? content.beforeAfter
@@ -183,6 +203,7 @@ export default function TestimonialsPage() {
   const journeyItems = stories.map((item) => ({
     id: item.id,
     who: [item.display_name, item.country].filter(Boolean).join(", "),
+    country: item.country,
     before: item.story,
     after: item.result,
     video: item.video_url,
@@ -235,7 +256,32 @@ export default function TestimonialsPage() {
                         {item.video ? (
                           <div className="tm-ba-video-wrap">
                             <div className="tm-ba-video">
-                              {isEmbeddableVideoUrl(item.video) ? (
+                              {isYouTubeUrl(item.video) ? (
+                                activeVideoId === item.id ? (
+                                  <iframe
+                                    src={`${toEmbedUrl(item.video)}?autoplay=1&rel=0&playsinline=1`}
+                                    title={`${item.who || "Student"} video testimonial`}
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowFullScreen
+                                  />
+                                ) : (
+                                  <button
+                                    type="button"
+                                    className="tm-ba-video-preview"
+                                    onClick={() => setActiveVideoId(item.id)}
+                                    aria-label={`Play ${item.who || "student"} video testimonial`}
+                                  >
+                                    <img
+                                      src={`https://i.ytimg.com/vi/${youtubeId(item.video)}/hqdefault.jpg`}
+                                      alt=""
+                                      loading="lazy"
+                                    />
+                                    <span aria-hidden="true">
+                                      <Play size={22} fill="currentColor" />
+                                    </span>
+                                  </button>
+                                )
+                              ) : isEmbeddableVideoUrl(item.video) ? (
                                 <iframe
                                   src={toEmbedUrl(item.video)}
                                   title={`${item.who || "Student"} video testimonial`}
