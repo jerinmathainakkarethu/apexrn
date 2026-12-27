@@ -16,6 +16,95 @@ import SectionTitle from "../components/ui/SectionTitle";
 import pageSettings from "../data/testimonials-page-settings.json";
 import testimonials from "../data/testimonials.json";
 
+const READ_MORE_LIMIT = 250;
+// Mobile (up to 767px) and desktop (1024px and up). Tablets show the full text.
+const READ_MORE_QUERY = "(max-width: 767px), (min-width: 1024px)";
+
+const MOBILE_QUERY = "(max-width: 767px)";
+
+const readMoreButtonStyle = {
+  display: "inline-block",
+  marginTop: 8,
+  padding: 0,
+  border: 0,
+  background: "none",
+  color: "inherit",
+  font: "inherit",
+  fontWeight: 600,
+  textDecoration: "underline",
+  cursor: "pointer",
+};
+
+function useMediaQuery(query) {
+  const [matches, setMatches] = useState(
+    () => typeof window !== "undefined" && window.matchMedia(query).matches,
+  );
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia(query);
+    const update = () => setMatches(mediaQuery.matches);
+
+    update();
+    mediaQuery.addEventListener("change", update);
+    return () => mediaQuery.removeEventListener("change", update);
+  }, [query]);
+
+  return matches;
+}
+
+function ReadMoreText({ text, enabled, collapseOnSwipe }) {
+  const [expanded, setExpanded] = useState(false);
+  const wrapperRef = useRef(null);
+
+  // Close the text once its card is swiped mostly out of the row
+  useEffect(() => {
+    if (!expanded || !collapseOnSwipe) return undefined;
+
+    const card = wrapperRef.current?.closest(".tm-ba");
+    const row = card?.parentElement;
+    if (!row) return undefined;
+
+    const handleScroll = () => {
+      const cardRect = card.getBoundingClientRect();
+      const rowRect = row.getBoundingClientRect();
+      const visibleWidth =
+        Math.min(cardRect.right, rowRect.right) -
+        Math.max(cardRect.left, rowRect.left);
+
+      if (visibleWidth < cardRect.width / 2) setExpanded(false);
+    };
+
+    row.addEventListener("scroll", handleScroll, { passive: true });
+    return () => row.removeEventListener("scroll", handleScroll);
+  }, [expanded, collapseOnSwipe]);
+  // Array.from keeps emoji from being cut in half
+  const characters = Array.from(String(text));
+
+  if (!enabled || characters.length <= READ_MORE_LIMIT) {
+    return <p>{text}</p>;
+  }
+
+  const sliced = characters.slice(0, READ_MORE_LIMIT).join("");
+  const lastSpace = sliced.lastIndexOf(" ");
+  // Avoid cutting in the middle of a word
+  const preview = (lastSpace > 0 ? sliced.slice(0, lastSpace) : sliced).trimEnd();
+
+  return (
+    <div ref={wrapperRef}>
+      <p>{expanded ? text : `${preview}…`}</p>
+      <button
+        type="button"
+        className="tm-readmore"
+        style={readMoreButtonStyle}
+        aria-expanded={expanded}
+        onClick={() => setExpanded((value) => !value)}
+      >
+        {expanded ? "Read less" : "Read more"}
+      </button>
+    </div>
+  );
+}
+
 function ScrollableRow({
   className,
   label,
@@ -190,6 +279,8 @@ function ScreenshotCard({ shot }) {
 export default function TestimonialsPage() {
   const content = pageSettings;
   const [activeVideoId, setActiveVideoId] = useState(null);
+  const useReadMore = useMediaQuery(READ_MORE_QUERY);
+  const isMobile = useMediaQuery(MOBILE_QUERY);
   const isVisible = (key) => content.sectionVisibility?.[key] !== false;
   const beforeAfter = Array.isArray(content.beforeAfter)
     ? content.beforeAfter
@@ -242,7 +333,13 @@ export default function TestimonialsPage() {
                             {content.beforeAfterSection.beforeLabel}
                           </span>
                         )}
-                        {item.before && <p>{item.before}</p>}
+                        {item.before && (
+                          <ReadMoreText
+                            text={item.before}
+                            enabled={useReadMore}
+                            collapseOnSwipe={isMobile}
+                          />
+                        )}
                       </div>
                       <span className="tm-ba-arrow" aria-hidden="true">
                         <ArrowRight size={20} />
@@ -309,7 +406,13 @@ export default function TestimonialsPage() {
                             )} */}
                           </div>
                         ) : (
-                          item.after && <p>{item.after}</p>
+                          item.after && (
+                            <ReadMoreText
+                              text={item.after}
+                              enabled={useReadMore}
+                              collapseOnSwipe={isMobile}
+                            />
+                          )
                         )}
                       </div>
                     </div>
@@ -318,8 +421,6 @@ export default function TestimonialsPage() {
             </ScrollableRow>
           </section>
         )}
-
-       
 
         {isVisible("messages") && (
           <section
