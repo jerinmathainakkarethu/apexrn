@@ -302,11 +302,11 @@ export default function TestimonialsPage() {
                                 />
                               )}
                             </div>
-                            {item.after && (
+                            {/* {item.after && (
                               <p className="tm-ba-video-caption">
                                 {item.after}
                               </p>
-                            )}
+                            )} */}
                           </div>
                         ) : (
                           item.after && <p>{item.after}</p>

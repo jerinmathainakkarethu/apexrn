@@ -1692,7 +1692,7 @@
     flex-wrap: nowrap;
     gap: 18px;
     margin-right: calc(-1 * var(--tm-scroll-edge));
-    padding: 0 var(--tm-scroll-edge) 12px 0;
+    padding: 0 var(--tm-scroll-edge) 12px 12px;
     overflow-x: auto;
     overflow-y: hidden;
     overscroll-behavior-x: contain;
