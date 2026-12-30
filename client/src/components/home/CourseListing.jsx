@@ -116,15 +116,15 @@ export default function CourseListing({ content }) {
         </div>
       </div>
 
-      {offer && (
-        <div className="course-offer" role="note">
-          {offer.icon && (
-            <span className="course-offer-icon" aria-hidden="true">
-              {offer.icon}
-            </span>
-          )}
-          <span>{offer.text}</span>
-        </div>
+      {offer && ( <></>
+        // <div className="course-offer" role="note">
+        //   {offer.icon && (
+        //     <span className="course-offer-icon" aria-hidden="true">
+        //       {offer.icon}
+        //     </span>
+        //   )}
+        //   <span>{offer.text}</span>
+        // </div>
       )}
 
       {listing.courses.length > 0 && (
